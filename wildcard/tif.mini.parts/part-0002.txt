@@ -1,112 +1,3 @@
-*.softronline.click
-*.softsagetrace.life
-*.softshoppe.com
-*.softsmart.mobi
-*.softsurroubdings.com
-*.softsurrounging.com
-*.softupdate-online.top
-*.softvivo.pro
-*.software-hub.pw
-*.softwarebilliger1.de
-*.softwarecdn.net
-*.softwaredlfast.top
-*.softwarepays.com
-*.softwareprofit.com
-*.softwaresdaily.com
-*.softwaretradegpt.com
-*.softwave.cc
-*.softzspot.com
-*.sofunhappy.com
-*.sofvenixpro-platform.com
-*.sogamosofonderia.com
-*.sogghovert.store
-*.soggudebil.store
-*.sognebeacon.pro
-*.sogocn.com
-*.sogoinvest.com
-*.sogos.net
-*.sogouapp.com
-*.sogouinput.net
-*.sogoullqgw.cyou
-*.sogous.cn
-*.sogoushuruf.net
-*.sogoushurufa.org
-*.sogousoft.com
-*.sogousrf.net
-*.soha.jp
-*.soham-sn.com
-*.sohezsoft.net
-*.sohigmbh.com
-*.sohlenlos.com
-*.sohu-5g-live.com
-*.sohu-cdn.com
-*.sohu-live-nba.com
-*.sohu-live-sohu.com
-*.sohu-tv-live.com
-*.soicau247.net
-*.soicauhuyentrang.com
-*.soicauvip.net
-*.soijoy-sence.com
-*.soilmix-ing.it
-*.soja.ir
-*.sojagi-xitavo.info
-*.sojakerzen.com
-*.sojcnfcvuslmv.online
-*.sok8.net
-*.sokari.shop
-*.sokdikksiiefgsdf.cyou
-*.sokkamaintenance.com
-*.soklose.com
-*.soklove.net
-*.sokoldohodava.net
-*.sokoldohodava-ai.com
-*.sokoldohodavaai.digital
-*.sokoldohodavaplatform.shop
-*.sokolikwartovin.net
-*.sokolkapitrost.live
-*.sokolkapitrost-pl.live
-*.sokolkapitrostai.com
-*.sokolkapitrosttrade.com
-*.sokolkapitur.net
-*.sokolrentovin.net
-*.sokolrostinektrading.com
-*.sol-casino.fr
-*.sol-land.com
-*.sol-live.com
-*.sol-whatsapp.com
-*.solacebeauty.shop
-*.solaceonyx.digital
-*.solacewertek.store
-*.solagoshop.de
-*.solamint.info
-*.solamira.de
-*.solamurionsiy.com
-*.solana-sol-qr-code-generator.com
-*.solana2mix.to
-*.solanadating.xyz
-*.solanainvestmentmanagementltd.com
-*.solanaoffice.xyz
-*.solanasas.com
-*.solancie.com
-*.solanex.de
-*.solanix.de
-*.solanobursencia.net
-*.solantex.com
-*.solar-core.site
-*.solar-energie24.com
-*.solar-liquid.de
-*.solar-pv24.com
-*.solar-starter.de
-*.solar-tracking-efficiency.com
-*.solar1erp.com
-*.solar4uhouston.online
-*.solara-app.digital
-*.solara-financelimited.com
-*.solara-tech-groupe.com
-*.solaraai.pro
-*.solaraaitrade.com
-*.solaraaitrade.live
-*.solaragentuk.online
 *.solaranlage-lausitz.de
 *.solarax-ai.com
 *.solarbooking.xyz
@@ -128,6 +19,7 @@
 *.solaricstore.com
 *.solarien-berlin.de
 *.solarinstallerscapetown.com
+*.solaris-capital.org
 *.solarisservice.xyz
 *.solarit.click
 *.solarixradiante.net
@@ -164,9 +56,9 @@
 *.sold84217.shop
 *.soldamarkstead.com
 *.soldamerkownia.com
-*.soldasco-dati.cloud
 *.soldasco-dati.live
 *.soldascodati.live
+*.soldascogrossengo.biz
 *.soldascogrossengo.digital
 *.soldascogrossengo.live
 *.soldascosegnali.biz
@@ -177,9 +69,7 @@
 *.solddelivery.xyz
 *.soldemeuble.com
 *.solderrequests.com
-*.soldesmartbit-pro.com
 *.soldesmartbitsoftware.com
-*.soldierby.com
 *.soldierreproduceadmiration.com
 *.solditrade.com
 *.soldivexoraia.net
@@ -192,7 +82,6 @@
 *.soleil-delivery.com
 *.soleilcapitange.live
 *.soleilcapitange.net
-*.soleilcapitange.shop
 *.soleilcapitange-fr.live
 *.soleilcapitence.live
 *.soleilcapitence-fr.live
@@ -202,7 +91,6 @@
 *.soleinvestivoai.digital
 *.solenneflowdex.live
 *.solenneflowdex-it.live
-*.solennel-fundviapro.com
 *.solentis.click
 *.solerendecto.store
 *.solethira.com
@@ -221,7 +109,6 @@
 *.solidactivencia.shop
 *.solidance.com
 *.solidapex.net
-*.solidapi.icu
 *.solidariteitwelvaart.live
 *.solidariteitwelvaart.net
 *.solidasecurovia.com
@@ -241,13 +128,11 @@
 *.solidewaren.com
 *.solidez-vaultis.org
 *.solidgrid.click
-*.solidinvest.co
 *.solidlyrotches.guru
 *.solidmonpe.com
 *.solidnybudowa.com
 *.solido-fluxrow.com
 *.solido-fluxrow.live
-*.solidoappsystem.com
 *.solidocuotariaje.net
 *.solidofficesclean.info
 *.solidofinetistrade.com
@@ -299,6 +184,7 @@
 *.soloblogger.sbs
 *.solodar.ru
 *.solofa.de
+*.soloffice.xyz
 *.solofficedot.shop
 *.soloitowo24pl.shop
 *.solomoncoder.com
@@ -378,6 +264,7 @@
 *.solvento-iberia.top
 *.solventus-shop.de
 *.solvenzahome.com
+*.solvera-taxemon.net
 *.solverane-dumarielle.net
 *.solveranedumarielle-fr.com
 *.solvexaccord.digital
@@ -400,6 +287,7 @@
 *.solvynmarkstead-aibot.uk
 *.solwynhome.com
 *.solxio-ai.live
+*.solzakei.biz
 *.solzakei.live
 *.solzakey.digital
 *.solzakeyplatform.shop
@@ -485,6 +373,7 @@
 *.sophos-med.ru
 *.sophosfiresystems.com
 *.sopiamazopia.digital
+*.sopiamazopia-ar.com
 *.soporte-apple.one
 *.soporte-dispositivos-apple.com
 *.soporte-microsoft.net
@@ -504,6 +393,7 @@
 *.sorakiro.com
 *.soralumina.net
 *.soralunez.net
+*.soravitgranville.com
 *.sorbas-grill.de
 *.sorbery.com
 *.sordidsicknessfaded.com
@@ -667,7 +557,6 @@
 *.sourcoireadvisory.com
 *.sourflour.org
 *.sourshaped.com
-*.sous-prefecture-saint-germain-en-laye.fr
 *.sousaltd.de
 *.soushin-office.com
 *.sout-mirtholm.co
@@ -678,7 +567,6 @@
 *.southafricafuturefund.digital
 *.southernfinancialbusiness-ebankingservices-secure.info
 *.southernlife.net
-*.southerntradesolution.click
 *.southfreck.com
 *.southradio.store
 *.southricad.store
@@ -714,6 +602,7 @@
 *.sovetogorod.ru
 *.sovetskie-plakaty.ru
 *.sovi.tw
+*.sovieignor.casa
 *.sovixfin.com
 *.sovqel.shop
 *.sovradepar.casa
@@ -744,7 +633,6 @@
 *.sozialversicherungsausweisportal.de
 *.sozodojo.net
 *.sozointernational.store
-*.sozokobosoftware.com
 *.sp-apple.com
 *.sp-delivery.top
 *.sp-laptop.ru
@@ -759,7 +647,6 @@
 *.spacecatholicpalmful.com
 *.spaceclubzone.monster
 *.spacecom.site
-*.spacefortuna11.fr
 *.spaceglobalventures.org
 *.spacepaytrade.com
 *.spacepolitics.com
@@ -767,7 +654,6 @@
 *.spacesniffer.app
 *.spacetraff.com
 *.spacetricgroup.com
-*.spaceware.to
 *.spacex-coin.com
 *.spacexlive.net
 *.spacexorbit.net
@@ -832,7 +718,6 @@
 *.sparkjoy.cc
 *.sparkle.store
 *.sparkle-sparkle.net
-*.sparkledrivees.com
 *.sparkleoffice.info
 *.sparkleofficeclean.info
 *.sparkleofficecleaning.info
@@ -848,7 +733,6 @@
 *.sparksoption.net
 *.sparkstudiopolite.bond
 *.sparnadik.info
-*.sparnadik.shop
 *.sparnadik-se.live
 *.sparrowaboveaveragedefence.com
 *.sparrowcanned.com
@@ -928,6 +812,7 @@
 *.spectre-network.org
 *.spectrumequitypulse.com
 *.spectrumpac.com
+*.specturnupdatingstatus.info
 *.spedition-tml.de
 *.speechcleopatraadmiral.com
 *.speed.ao
@@ -944,7 +829,7 @@
 *.speedfitnessems.com
 *.speedgamer.top
 *.speediahost.us
-*.speedingdetectedreluctant.com
+*.speeding-date.xyz
 *.speedinpc.com
 *.speedkit.de
 *.speedkredyt.pl
@@ -995,6 +880,7 @@
 *.sphexunot.site
 *.sphlkyaashttk.com
 *.sphlttrutk.com
+*.spiccrispr.casa
 *.spice77.site
 *.spiceaffairs.in
 *.spicebooking.xyz
@@ -1025,15 +911,16 @@
 *.spielzeugeneu.de
 *.spiffcoin.net
 *.spiffing.bet
-*.spigendeutschlandshop.com
 *.spike-axid.live
+*.spike-cormaxpro.com
 *.spike-daypro2u.com
 *.spike-flarex-nx.net
 *.spike-xp-adipex.live
 *.spikeapp.digital
 *.spikeaxid2u.live
 *.spikeaxid2u.net
-*.spikecormaxpro.win
+*.spikecormaxpro.club
+*.spikecormaxpro.net
 *.spikecormaxpro-ai.com
 *.spikeexorexx.pro
 *.spikeflarex-nx.pro
@@ -1047,6 +934,7 @@
 *.spin-coins.com
 *.spin-dynasty-casino.fr
 *.spin-games.cc
+*.spin-live-igrat.sbs
 *.spin2u.io
 *.spin7.icu
 *.spin96.com
@@ -1130,6 +1018,7 @@
 *.spiritualsociety.com
 *.spirulinplus.pl
 *.spiszswit.info
+*.spitandmalachite.com
 *.spitishops.shop
 *.spitriathlon.com
 *.spitzhunde.de
@@ -1203,7 +1092,6 @@
 *.sportcrousmontpellier.fr
 *.sportelit.de
 *.sportemis.bid
-*.sportexpert.it
 *.sportezpremium.com
 *.sportfanlab.com
 *.sportfirestore.com
@@ -1224,7 +1112,6 @@
 *.sporting-live-sohu.com
 *.sportirehab.shop
 *.sportisimo.click
-*.sportisimodiscount.shop
 *.sportlandlv.com
 *.sportlineng.com
 *.sportloutlsasgr.com
@@ -1246,7 +1133,6 @@
 *.sports4u.info
 *.sportsapparelmarket.com
 *.sportsbar-durmersheim.de
-*.sportsbookatlas.com
 *.sportschuheinov.com
 *.sportsdating.app
 *.sportsdorect.com
@@ -1276,7 +1162,6 @@
 *.spostsotto.click
 *.spot-7c-totraxsolution.com
 *.spot-site.com
-*.spot-whatsapp.com
 *.spot10t-vyno-software.com
 *.spotbooking.xyz
 *.spotcelexaxtrade.com
@@ -1295,6 +1180,7 @@
 *.spotify-downloads.com
 *.spotify-update-account.online
 *.spotifydl.xyz
+*.spotifyvibe.com
 *.spotimovaxpip.digital
 *.spotimovaxpiptrade.com
 *.spotkapidex-ai.shop
@@ -1471,8 +1357,6 @@
 *.srhcrowngroups.com
 *.sribargavanknits.com
 *.sridbot.com
-*.srimepickk.shop
-*.srinsbolqpahk.online
 *.sritcara.in
 *.srivora.com
 *.srksbbbh.com
@@ -1505,7 +1389,6 @@
 *.sryjfwjoeujnyfptujlx.com
 *.srylab.bio
 *.srynmw.com
-*.srzxnft.bond
 *.ss-01.com
 *.ss-youtube.online
 *.ssbzmoy.biz
@@ -1692,7 +1575,6 @@
 *.stakebro77.com
 *.stakeca.com
 *.stakecas1no.fr
-*.stakecasinonl.fr
 *.stakeceiling.xyz
 *.stakeconsole.com
 *.stakefinapp.net
@@ -1724,7 +1606,6 @@
 *.stakelotemax700-it.com
 *.stakelotemaxfintrade.com
 *.stakemanerix.com
-*.stakemanerix06.live
 *.stakemanerix06ai.com
 *.stakemanerix6.pro
 *.stakemanerix600platform.com
@@ -1737,9 +1618,13 @@
 *.stakemaxalt08.net
 *.stakemaxalt08-es.com
 *.stakemaxalt9.pro
+*.stakemonry.info
 *.stakemonry.org
 *.stakemonry.pro
+*.stakemonry-ai.com
+*.stakemonry-ai.net
 *.stakemonry-ai.pro
+*.stakemonry-uk.com
 *.stakemonry-uk.pro
 *.stakemoor.com
 *.stakemoor.digital
@@ -1853,6 +1738,7 @@
 *.star-azure.com
 *.star-gamer.com
 *.star-layer.com
+*.star-live-top.sbs
 *.star-whatsapp.com
 *.staradsmedia.com
 *.starai-ai.com
@@ -1886,7 +1772,6 @@
 *.starforge927.shop
 *.stargate-spiritual.com
 *.stargate-spiritual.net
-*.stargatecafe.com
 *.stargaze.life
 *.starglidhub.shop
 *.starix117cloudflare.click
@@ -1896,7 +1781,6 @@
 *.stark-ertragnavis.pro
 *.stark-vardeborg.pro
 *.stark-wachburg.net
-*.starkbargeno-ai.pro
 *.starkelin.digital
 *.starkertragnavis.com
 *.starkertragnavis.pro
@@ -1925,14 +1809,12 @@
 *.starlaunchcapital.shop
 *.starlightbitvox.live
 *.starlightstakemarket.com
-*.starling-aegistra.live
 *.starling-aegistra.net
 *.starlingaegistra.live
 *.starlingaegistra.pro
 *.starlingaegistra-platform.com
 *.starlingcapitaltrade.shop
 *.starlink-tracking.com
-*.starlink-wallis.wf
 *.starlink9527.com
 *.starlord.digital
 *.starman.info
@@ -1986,11 +1868,11 @@
 *.statcounters.info
 *.statdelivery.xyz
 *.state-whatsapp.com
+*.statebilltracking.app
 *.stateemployees-en.org
 *.stateemployees-us.org
 *.statementsclaw.com
 *.stateoftheseason.com
-*.staterosai.shop
 *.statespiecehooter.com
 *.stathero-engine.com
 *.stathero-gr.com
@@ -2027,6 +1909,7 @@
 *.staveluno.com
 *.stavitrans.store
 *.stavix.live
+*.stavki-v-live.ru
 *.stax.limited
 *.staxrip.com
 *.stay-and-relax.com
@@ -2198,6 +2081,7 @@
 *.steamcommuuity.com
 *.steamcommvnity.com
 *.steamcommvnlty.com
+*.steamcommynity.ru
 *.steamcomnmunlty.com
 *.steamcomnnunijty.com
 *.steamcomnnunity.com
@@ -2270,6 +2154,7 @@
 *.steampowered.tw
 *.steampowered.us
 *.steampowered.xyz
+*.steampowered-zhcn.cn
 *.steampoweredcommunity.com
 *.steampoweredd.com
 *.steampoweredpoetry.com
@@ -2363,7 +2248,6 @@
 *.steinbrennholz.de
 *.steincoreina.biz
 *.steincoreina.sbs
-*.steincoreinaengine.shop
 *.steiner-kg.at
 *.steinersearch.at
 *.steinertragheim.de
@@ -2412,6 +2296,7 @@
 *.stelvara.online
 *.stemacommunity.com
 *.stemapowered.com
+*.stemboastfulrattle.com
 *.stemcellserectiledysfunction.com
 *.stemcommunities.com
 *.stemfsburo.store
@@ -2441,7 +2326,6 @@
 *.stepnura.com
 *.stepprsinsolesstore.com
 *.steprix.com
-*.stepupnetworks.com
 *.stereiaxiovia.com
 *.sterelomami.online
 *.stereospoutfireextinguisher.com
@@ -2450,6 +2334,7 @@
 *.sterk-borsfjord.live
 *.sterk-evolux.digital
 *.sterk-kalvix-engine.com
+*.sterk-pandwelvatie.pro
 *.sterkapitent.store
 *.sterkborsfjord.digital
 *.sterkborsfjord.pro
@@ -2500,9 +2385,9 @@
 *.sterkkapiteld.shop
 *.sterkpandewelvatie.shop
 *.sterkpandwelvatie.net
+*.sterkpandwelvatie.vip
 *.sterkpandwelvatie-invst.live
 *.sterkrendhof.net
-*.sterksparingsel.com
 *.sterkwaardborg.store
 *.sterlavo.com
 *.sterling-fondvale.com
@@ -2640,6 +2525,7 @@
 *.stochastic-ai.live
 *.stock-crypto.com
 *.stock-fishing.com
+*.stock3-ai.live
 *.stock3-ai.org
 *.stock3ai.net
 *.stock3ai-system.pro
@@ -2660,7 +2546,10 @@
 *.stockwave-aisystem.com
 *.stockyardx.live
 *.stockyis.com
+*.stodig-spareskapet.net
+*.stodig-spareskapet.org
 *.stodigledheim.com
+*.stodigspareskapet.net
 *.stoertebekkerbeauty.shop
 *.stoff-heim.com
 *.stogramstore.pl
@@ -2706,6 +2595,7 @@
 *.stoneislandsuomi.org
 *.stoneoffice.cn
 *.stoneoffice.xyz
+*.stonepberch.shop
 *.stonequar.info
 *.stonerendive.net
 *.stonewyld.com
@@ -2754,6 +2644,7 @@
 *.store-rx.com
 *.store-sogou.com
 *.store-specialty.com
+*.store-steampowered.cn
 *.store-steampowered.ru
 *.store-steampowered-zhcn.cn
 *.store-ue.online
@@ -2858,9 +2749,7 @@
 *.straitsvaultai.live
 *.strakon.click
 *.straltauro.store
-*.strang-01-static.com
 *.strangefullthiggngs.com
-*.strangespace.net
 *.straospedi.casa
 *.strap-hub.shop
 *.strat-collab.land
@@ -2869,7 +2758,6 @@
 *.strategicinsightreport.com
 *.strategicinvestmentanalysis.pro
 *.strategicoutlookwire.com
-*.strategicvisiondaily.com
 *.strategicwealthway.com
 *.strategy-delivery.info
 *.strategy-delivery.online
@@ -2963,7 +2851,6 @@
 *.streameast-live.shop
 *.streameast-live.site
 *.streameast-live.watch
-*.streamedex500.pro
 *.streameli.com
 *.streamers-live.fun
 *.streamerymax600trade.com
@@ -3008,7 +2895,6 @@
 *.streamsyseprex-es.com
 *.streamvod.pl
 *.streamwyck-capital.net
-*.streamwyckcapital.digital
 *.strebrain.site
 *.stredock.info
 *.stredripplane.site
@@ -3031,7 +2917,6 @@
 *.strenuoustarget.com
 *.strenware.site
 *.streplix.blog
-*.stretchedadjustment.com
 *.stretchedbarbarian.com
 *.stretrix.online
 *.streuunsmo.store
@@ -3102,7 +2987,6 @@
 *.stromexapexapp.com
 *.stromexapexapp.org
 *.stromexapextrade.com
-*.stromgainlux-software.com
 *.stromioteno.store
 *.stromlieferantenwechseln.de
 *.stromraum-studio.de
@@ -3167,7 +3051,6 @@
 *.studio-obs.pro
 *.studio-taddei.it
 *.studio-wallcovering-fort-mill.space
-*.studio-wuxingtiyu.cn
 *.studio100-invest.pro
 *.studio100investtrade.com
 *.studio34beautylab.com
@@ -3246,6 +3129,7 @@
 *.stvondaruno-aibot.com
 *.stvulkadro.net
 *.stx-eu.shop
+*.stxbanking.xyz
 *.stxnetwork-ai.com
 *.stydpueb.club
 *.stylanilo.com
@@ -3280,6 +3164,7 @@
 *.subaupgrade.info
 *.subciacmae.store
 *.subcodetas.store
+*.subcokalli.casa
 *.subdefabbr.casa
 *.subdelivery.xyz
 *.subduedbus.com
@@ -3372,7 +3257,6 @@
 *.sueltocreditanteopiniones.shop
 *.sueracismconsequently.com
 *.suessegenuss.com
-*.sufasii.pro
 *.suffixtranslation.com
 *.suffoquart.store
 *.suffrinfer.store
@@ -3391,6 +3275,7 @@
 *.sugarboxxx.net
 *.sugarcapital.net
 *.sugargoospreadsheet-reddit.com
+*.sugarloom.top
 *.suggecambi.rest
 *.suggefaunu.store
 *.sugsynosuite.site
@@ -3451,6 +3336,7 @@
 *.sukuinote.jp
 *.sulacodu.top
 *.suleko.shop
+*.sulenntfeel.com
 *.sulfapatog.online
 *.sulkgrinseafood.com
 *.sulkvulnerableexpecting.com
@@ -3459,7 +3345,6 @@
 *.sulphmozar.rest
 *.sulphsopra.online
 *.sulqavo.shop
-*.sultanaexecutive.com
 *.sultanapp.fr
 *.sultanbonus.fr
 *.sultanfr.fr
@@ -3484,6 +3369,7 @@
 *.sumdelivery.xyz
 *.sumenut.digital
 *.sumeriavgv.digital
+*.sumholdment.com
 *.sumi.app
 *.sumiko.vu
 *.summer-island.de
@@ -3541,6 +3427,7 @@
 *.sundeko.shop
 *.sundelivery.xyz
 *.sundrugstore.com
+*.sunfarm.net
 *.sunflagsteel.com
 *.sunform.click
 *.sunfort-portdex.org
@@ -3642,7 +3529,6 @@
 *.superbanking.xyz
 *.superblogger.su
 *.superbmarket.com
-*.superbniiesseslotions.info
 *.superbooking.shop
 *.superbowsm.top
 *.supercarpi.store
@@ -3737,13 +3623,12 @@
 *.supnewdmn.com
 *.suporte-gerentenetempresas.info
 *.suporte-online.click
-*.suportejuridicopj.com
-*.suportenetempresas.info
 *.suportenetempresaspj.net
 *.suportepjatualizacao.digital
 *.suporteprimepf.com
 *.suppenmarkt.com
 *.supperbloommag.com
+*.suppleone.com
 *.supplierseu.com
 *.supplyoutdoorgear.com
 *.supplypopfiletoday.monster
@@ -3751,11 +3636,12 @@
 *.supplyuniversaloffice.live
 *.support-apple.net
 *.support-applemap.live
-*.support-colis-centre.com
 *.support-colis-info.com
+*.support-findmyiphone-online.com
 *.support-handling.info
 *.support-info-renouvellementcom.com
 *.support-konto-netflix.com
+*.support-live.com
 *.support-maps.live
 *.support-myaccountaccess.com
 *.support-netflix-konto.com
@@ -3771,9 +3657,7 @@
 *.supportdatainput.top
 *.supportedpantry.com
 *.supporthype.com
-*.supportiveinvoicevarnish.com
 *.supportplpassist-online.com
-*.supportsite.help
 *.supposecrummystorm.com
 *.supposedsite.com
 *.suppressedbottlesenjoyable.com
@@ -3823,7 +3707,6 @@
 *.surge-whatsapp.com
 *.surgecardinfo.click
 *.surgicalconceivedrighteous.com
-*.surgicell.com
 *.surinversorio.click
 *.surl.gd
 *.surmisemusedepartments.com
@@ -3890,6 +3773,7 @@
 *.suunto2026.live
 *.suuntos.pl
 *.suvaki.shop
+*.suveneoutlet.com
 *.suvenir-gifts.ru
 *.suvqen.shop
 *.suwarisara.com
@@ -3899,7 +3783,7 @@
 *.sv-office.ru
 *.sv-schiffmann.de
 *.sv-whatsapp.com
-*.sv388-live.com
+*.svagausola.casa
 *.svagocardu.online
 *.svampchamo.store
 *.svap-soft.com
@@ -3937,7 +3821,6 @@
 *.sviluaspri.store
 *.sviluppo.host
 *.svip-pl.com
-*.svit-majetiste.live
 *.svit-vzrustonta.com
 *.svit-vzrustonta.shop
 *.svitava24.cz
@@ -4091,7 +3974,6 @@
 *.swaptairesystem.com
 *.swaptairetrade.com
 *.swaptairis.app
-*.swaptairis.co
 *.swaptairis.net
 *.swaptairis-app.fr
 *.swaptairis-fr.com
@@ -4172,7 +4054,6 @@
 *.swiatpsychoterapii.pl
 *.swiatsaun.com
 *.swiattesterow.pl
-*.swiatwhisky.com
 *.swidex247tracking.space
 *.swietna-pozyczka.pl
 *.swietnebuty.pl
@@ -4250,14 +4131,13 @@
 *.swissmain.com
 *.swissnovapharmaceuticals.com
 *.swisspartners-ag.com
-*.swisspay.fr
 *.swisspost-delivery.com
 *.swissquant-ai.com
 *.swissquantai.net
-*.swissquantai.shop
 *.swisstrusttoke.de
 *.swissvaultfinance.com
 *.swisswatch.pl
+*.swisswealthai-platform.com
 *.swisx.money
 *.swit-kapitel.online
 *.switch-axid-hex-pro.com
@@ -4282,7 +4162,6 @@
 *.switchoffice.xyz
 *.switchx2-3.com
 *.switkapitel.store
-*.switowin-zyskarnia.com
 *.switowin-zyskarnia.live
 *.switowinzyskarnia.com
 *.switowinzyskarnia.live
@@ -4291,6 +4170,7 @@
 *.swixfabrikverkauf.com
 *.swixski.de
 *.swlife.jp
+*.swnc-whatsapp.com
 *.swojemeble.com
 *.swollenbasis.com
 *.swoop2.me
@@ -4301,7 +4181,6 @@
 *.swquaticfx.info
 *.swrksnogbbojn.online
 *.swscripts.com
-*.swsjws.sbs
 *.swswss.shop
 *.swswsw.shop
 *.swtt.cc
@@ -4327,7 +4206,6 @@
 *.sxhhyy.com
 *.sxjingyue.com
 *.sxjjdz.com
-*.sxjsbwg.com
 *.sxkfy.com
 *.sxkj999.vip
 *.sxmessengers.com
@@ -4359,6 +4237,7 @@
 *.sydneypools1.net
 *.sydotvil.shop
 *.sydpark.de
+*.sygnia-ai.com
 *.sygnia-ai.live
 *.sygniaai.com
 *.sygniaai.digital
@@ -4409,6 +4288,7 @@
 *.sync-auth.at
 *.sync-office.com
 *.sync-wa-whatsapp.com
+*.sync-whatsapp-pro.com
 *.syncadv.com
 *.syncarapro.net
 *.syncarapro2901.net
@@ -4495,7 +4375,6 @@
 *.synthalora-platform.com
 *.synthaloraaes.com
 *.synthaloraai.pro
-*.synthaloraai-system.com
 *.synthaloraapp.com
 *.synthalorait.net
 *.synthaloraitalia.com
@@ -4540,6 +4419,7 @@
 *.syscarelogics.biz
 *.syscation.com
 *.syschat-whatsapp.com
+*.sysco.one
 *.sysdata-whatsapp.com
 *.sysdev.top
 *.sysedge-whatsapp.com
@@ -4627,7 +4507,6 @@
 *.szybkiprofion.com
 *.t-bybit.com
 *.t-invest.live
-*.t-invest.shop
 *.t-machinery.ru
 *.t-post.com
 *.t-servis.com
@@ -4652,6 +4531,7 @@
 *.ta1kcall.site
 *.ta3nfsordd.com
 *.taaeiuep.com
+*.taalvistahotel-booking.com
 *.taartstore.xyz
 *.taatis.shop
 *.taatisa.shop
@@ -4668,7 +4548,6 @@
 *.taatisv.shop
 *.taatisw.shop
 *.tabaclilia.store
-*.tabak.hr
 *.tabakcutter.com
 *.tabatti.com
 *.tabawin.com
@@ -4765,7 +4644,6 @@
 *.tagthesponsor.com
 *.tahaplap.com
 *.tahfhg.com
-*.tahiticryptotrading.shop
 *.tahsigeome.casa
 *.tahsinbillah.com
 *.tahtikielos.net
@@ -4786,7 +4664,12 @@
 *.tailscale-platform.pro
 *.tailscale-relay.com
 *.tailscale-secure.digital
+*.taimei-f926.cc
+*.taimei-f928.cc
+*.taimei-f954.cc
 *.taimei-l1860.cc
+*.taimei-l912.cc
+*.taimei-l963.cc
 *.tainauriutrade.com
 *.taino-dating.ru
 *.taintsodom.store
@@ -4800,7 +4683,6 @@
 *.taishanlaw.com
 *.taitomarkbittrade.com
 *.taitroupe.com
-*.taivideo-tiktok.com
 *.taiwanoffice.xyz
 *.taixiumomo.com
 *.taixiumomo.me
@@ -4819,7 +4701,6 @@
 *.takaventix.live
 *.takaventix-fr.live
 *.takawentikssystem.digital
-*.take-care.africa
 *.takeadeals.com
 *.takebad1.com
 *.takebooking.xyz
@@ -4896,18 +4777,19 @@
 *.tallfin.cc
 *.tallidancy.com
 *.tallidancy.live
+*.tallidancy-ie.net
 *.tallidansi.com
 *.tallidansi-ie.live
 *.tallioneir.store
 *.talllafin.live
 *.tallostylo.casa
-*.tallowooyrand.info
 *.tallrenadvisors.store
 *.talltracking.xyz
 *.tallybrance.net
 *.tallygainor.com
 *.tallygainortech.shop
 *.tallypost.net
+*.tallyvorage.cloud
 *.tallyvorage.shop
 *.tallyvorage-app.pro
 *.tallyvorage-uk.pro
@@ -4955,7 +4837,6 @@
 *.talvornik-app.com
 *.talvornik-poland.com
 *.talvornikplattform.click
-*.talvozeno.eu
 *.talvurieks.at
 *.talvurieks.cloud
 *.talvurieks.digital
@@ -5007,10 +4888,10 @@
 *.tamkeen-delivery.com
 *.tamky.city
 *.tammycooly.com
-*.tamnetut.com
 *.tampaslope.store
 *.tampionbaryte.com
 *.tanagsmors.store
+*.tanamisignal.com
 *.tanasc.shop
 *.tanasdg.shop
 *.tanasj.shop
@@ -5042,7 +4923,6 @@
 *.tanoariarocha.com
 *.tanop.uk
 *.tanouchiganka.com
-*.tanqiuba-apple.com
 *.tanqiubapingtai-online.cn
 *.tanszepaliwo.shop
 *.tantan-dating.com
@@ -5053,7 +4933,9 @@
 *.tanxing.space
 *.tanzcentrum-office.com
 *.tanzdock.de
+*.taobanking.xyz
 *.taojikewan.com
+*.taooffice.xyz
 *.taoshopgame.com
 *.taparchieadvantages.com
 *.tape.media
@@ -5067,6 +4949,7 @@
 *.tapgen.com
 *.tapi2.jp
 *.tapigyu.pro
+*.taping-deals.xyz
 *.tapirsdecus.qpon
 *.tapk.it
 *.taplamyoutube.com
@@ -5092,9 +4975,7 @@
 *.taranvixol.com
 *.tarascann.com
 *.tarbeya.net
-*.tarcza-dochodel.net
 *.tarczadochodel.com
-*.tarczadochodel.net
 *.tarczy-kapitalu.com
 *.tarczy-kapitalu.net
 *.tarczy-kapitalu.online
@@ -5131,7 +5012,6 @@
 *.taripay.africa
 *.tariralodevaden.sbs
 *.tarivenk.com
-*.tarkeygroup.store
 *.tarkkakasvonvik.com
 *.tarlagasso.casa
 *.tarmac-booking.com
@@ -5156,7 +5036,6 @@
 *.tartstucktooarylide.cfd
 *.tartube.org
 *.taruhanolahraga.com
-*.tarumedelsystem.pro
 *.taryv.com
 *.tarza-store.com
 *.tasa-ing.ch
@@ -5310,7 +5189,6 @@
 *.tbpykhosbxybb.online
 *.tbqksjv.xyz
 *.tbqvwsws.shop
-*.tbsource.click
 *.tbsource.live
 *.tbtconcept.com
 *.tbyt.club
@@ -5380,6 +5258,7 @@
 *.team.army
 *.team.bi
 *.team-bmw.digital
+*.team-ck.cc
 *.team-gucci.com
 *.team-hi.com
 *.team-jcc.com
@@ -5392,11 +5271,11 @@
 *.team-ul.com
 *.team-ur.com
 *.team-wf.com
+*.team-whatsapp-connect.com
 *.team-wlo.com
 *.team-za.com
 *.teambike-hamburg.de
 *.teamcommunity-account.com
-*.teamcomunity-access.com
 *.teamcomunity-account.com
 *.teamconditioned.online
 *.teamconstructlon.com
@@ -5426,6 +5305,8 @@
 *.teamtrined.nl
 *.teamviwer.com
 *.teaqmxvlra.click
+*.teaqwa.homes
+*.teaqwo.homes
 *.teatre-billets-my.com
 *.teatre-mstudio.site
 *.teatretiket.ink
@@ -5526,7 +5407,6 @@
 *.tecnofixpc.com
 *.teco-baseny.com
 *.tecotaa.vip
-*.tecpasco.com
 *.tectrixsnavvle.com
 *.tecunonline.com
 *.tecurrencyonline.digital
@@ -5570,7 +5450,6 @@
 *.tegqpyta.wiki
 *.tegrarcmgui.org
 *.tegzmxqlna.fit
-*.tehigrea.com
 *.tehnomag.rs
 *.tehrantimes.org
 *.teich-gartenbau-zickert.de
@@ -5655,7 +5534,6 @@
 *.tejerwkxqm.fit
 *.tejesilverte.click
 *.tejesmbqfxn.ink
-*.tejesolution.ink
 *.tejespeedway.fit
 *.tejetransfor.shop
 *.tejeuniverse.fit
@@ -5804,7 +5682,6 @@
 *.teleerspgr.help
 *.teleerxqua.click
 *.teleesnobo.shop
-*.teleestioc.luxe
 *.teleestlro.yoga
 *.teleevatex.club
 *.teleexoxxs.help
@@ -5820,13 +5697,11 @@
 *.telefestore.com
 *.teleflowst.click
 *.telefon-sparfuchs.de
-*.telefonica.shop
 *.teleformul.club
 *.teleformul.help
 *.telefuitim.club
 *.telefunotoi.click
 *.telefunotoi.help
-*.telefunotoi.shop
 *.telefxsdyn.click
 *.telefxsdyv.shop
 *.telega.info
@@ -5847,9 +5722,7 @@
 *.telegram.fans
 *.telegram.feedback
 *.telegram.finance
-*.telegram.global
 *.telegram.land
-*.telegram.name
 *.telegram.nexus
 *.telegram.services
 *.telegram.yt
@@ -5857,7 +5730,6 @@
 *.telegram-ads.top
 *.telegram-agentur.com
 *.telegram-agentur.de
-*.telegram-ai.click
 *.telegram-appstore.com
 *.telegram-asia.com
 *.telegram-bot.top
@@ -5906,7 +5778,6 @@
 *.telegram-pm.org
 *.telegram-premim.com
 *.telegram-premim.net
-*.telegram-premim.sbs
 *.telegram-premus.net
 *.telegram-qb.org
 *.telegram-qz.com
@@ -5924,6 +5795,7 @@
 *.telegram-tg.top
 *.telegram-video.click
 *.telegram-views.shop
+*.telegram-vpn.org
 *.telegram-x.net
 *.telegram-yh.com
 *.telegram-yilongcloud.com
@@ -5955,6 +5827,7 @@
 *.telehprovc.click
 *.telehtproa.beer
 *.telehtproa.click
+*.telehtproa.help
 *.telehtproa.luxe
 *.telehtyout.luxe
 *.telehtyout.yoga
@@ -6021,9 +5894,10 @@
 *.telekom-mail.xyz
 *.telekom-partner-winsen-luhe.de
 *.telekom-q.shop
+*.telekom-r.shop
 *.telekom-vertragsservice.de
 *.telekom-w.shop
-*.telekomai.pro
+*.telekom-y.shop
 *.telekraypr.luxe
 *.telekrypxo.club
 *.telekrypxo.shop
@@ -6440,6 +6314,7 @@
 *.telijerskap.com
 *.telimenastudio.live
 *.teliontrade.com
+*.telivarozunodexonaritariloro.digital
 *.telizunokarozentodexo.com
 *.teljerskap.net
 *.teljingelse-no.com
@@ -6506,6 +6381,7 @@
 *.ten-zaru.com
 *.tenacribre.store
 *.tenang-delivery.com
+*.tenardship.com
 *.tenardship-system.digital
 *.tenbazi.store
 *.tencentapigw.com
@@ -6566,6 +6442,9 @@
 *.tenxzren.com
 *.tenzo-briefing.com
 *.tenzvalorant-event.com
+*.teon-gas.org
+*.teongas.co
+*.teongas.org
 *.tepgjta.help
 *.tepgjta.shop
 *.tepgjta.work
@@ -6577,6 +6456,7 @@
 *.teprox.com
 *.tepyvma.wiki
 *.teq1.com
+*.teq9.com
 *.tequilacofradiamx.com
 *.ter-dexlink.net
 *.tera-home.com
@@ -6856,7 +6736,6 @@
 *.terinaverkler.click
 *.terkun.shop
 *.terl-ing-web.pro
-*.termavise.com
 *.termavise.digital
 *.termaviseengine.com
 *.termcolonialhedwig.com
@@ -6926,7 +6805,7 @@
 *.terrvedish.site
 *.terskul.shop
 *.terso-beniaggio.com
-*.tersobeniaggio.online
+*.tersobeniaggio-it.net
 *.tersobeniaggiosolution.digital
 *.tersoquotifenza.net
 *.tervak.shop
@@ -6961,11 +6840,13 @@
 *.tervuqia.digital
 *.tervuqia.shop
 *.tervuqia-ai.net
+*.tervuqia-ro.pro
 *.terxqvplma.click
 *.terxqvplma.shop
 *.teryon-syltrix-engine.com
 *.terzake.shop
 *.terzaketrade.com
+*.terzariapp.casa
 *.tescalumni.com
 *.tesco-exp.com
 *.tesco-service.com
@@ -7017,7 +6898,6 @@
 *.tesorvenza.online
 *.tesorvenzahub.com
 *.tessboost.info
-*.tesseract-ocr.com
 *.tesskashift.site
 *.tesskobrain.site
 *.tesslabsexa.site
@@ -7034,7 +6914,9 @@
 *.test-live-entri-de18121115.com
 *.test-live-entri-de18121115.info
 *.test-live-entri-us-pp15121432.com
+*.test-wab-whatsapp.com
 *.test-wolf.com
+*.test198.icu
 *.testachatsstart2invest.shop
 *.testbooksolutions.com
 *.testcountry.store
@@ -7047,6 +6929,7 @@
 *.testingmetriksbre.ru
 *.testingmfa.com
 *.testkitsforcoronavirus.com
+*.testmyspeed.com
 *.testolan.pl
 *.testony.com
 *.testorino.de
@@ -7288,7 +7171,6 @@
 *.texeprosuj.wiki
 *.texeprosuj.work
 *.texepxxobn.help
-*.texepzxqvl.club
 *.texequantu.ink
 *.texequantu.work
 *.texeqvxlra.love
@@ -7365,6 +7247,7 @@
 *.tezqvlxnpa.shop
 *.tezqvmep.shop
 *.tezulqaro.info
+*.tezuvo-maximo.com
 *.tezyrlhucolnv.website
 *.tf2play.ru
 *.tfashionsale.com
@@ -7402,12 +7285,10 @@
 *.tgram.cc
 *.tgram.ru
 *.tgrdgljt.shop
-*.tgrihjk.bond
 *.tgrqe.org
 *.tgsubs.com
 *.tgverify.us
 *.th-bing.com
-*.th0manns0und.shop
 *.thachie.com
 *.thaibikeworld.com
 *.thaibizdaily.com
@@ -7453,7 +7334,6 @@
 *.thaopen.com
 *.tharba.online
 *.tharviqulmesaneia.com
-*.that2guitarguy.com
 *.thatdguavina.cfd
 *.thathislitt.ru
 *.thatswhatkidswant.com
@@ -7466,7 +7346,6 @@
 *.the-apexmeridianapp.net
 *.the-apexmeridianapp.org
 *.the-apple-island.de
-*.the-atomcapital.com
 *.the-auntrix-cipherai.com
 *.the-auntrix-cipherai.org
 *.the-auntrixcipherai.net
@@ -7526,7 +7405,6 @@
 *.the-kaisersignalapp.com
 *.the-kaisersignalapp.net
 *.the-kaisersignalapp.org
-*.the-killing-smotret-online-lordfilm.ru
 *.the-kronbergai.com
 *.the-kronentrader-gpt.com
 *.the-kronpeakai.com
@@ -7538,7 +7416,6 @@
 *.the-life-style-magazine.com
 *.the-lucernaedgegpt.com
 *.the-lucrenai.net
-*.the-lucrenai.org
 *.the-lucrox-ai.org
 *.the-lucroxai.org
 *.the-lumetrixaiapp.com
@@ -7563,10 +7440,7 @@
 *.the-obsidianedgeaiapp.org
 *.the-obsidianedgeapp.com
 *.the-office-agency.app
-*.the-office-smotret-online-lordfilm.ru
 *.the-oxford-club.com
-*.the-pagtrixai.com
-*.the-pagtrixai.org
 *.the-paramountedgeai.net
 *.the-photonsyncai.com
 *.the-photonsyncai.net
@@ -7582,6 +7456,7 @@
 *.the-rhevoncrest.org
 *.the-rivieramatrixai.com
 *.the-rivieramatrixai.org
+*.the-roundtable.net
 *.the-rynexoouro.com
 *.the-rynexoouro.org
 *.the-santander-family.com
@@ -7644,6 +7519,7 @@
 *.thebeautyguru.live
 *.thebellaroforgegpt.com
 *.thebellows.shop
+*.thebergmanncore.com
 *.thebergsignal-gpt.com
 *.thebergsignal-gpt.org
 *.thebespokealone.shop
@@ -7659,7 +7535,6 @@
 *.thebitcoin-everest-ai.com
 *.thebitcoineverestai.com
 *.thebitcoinfreedom.digital
-*.thebitcoinfreedom.pro
 *.thebitcoinfreedomplatform.pro
 *.thebitcoinprimeapp.com
 *.thebitcoinsmarter.com
@@ -7694,6 +7569,7 @@
 *.theclientisalwaysright.com
 *.thecloudnest.shop
 *.theclubhousecasino.com
+*.thecoconut-tree.com
 *.thecoffeecup-gift.com
 *.thecompositetoecap.shop
 *.theconfessproject.com
@@ -7752,7 +7628,6 @@
 *.theelitemarketai.org
 *.theelmstone.shop
 *.theenergyrevolution-net.shop
-*.theepsie.com
 *.theescapemagazine.com
 *.theeversite.com
 *.theexitcode.net
@@ -7779,6 +7654,7 @@
 *.thefourdayworkweek.com
 *.thefoureyedfox.com
 *.thefrontoffice.app
+*.thefuturephases.com
 *.thefxleads.com
 *.thefyron-crest.com
 *.thegamearcade.com
@@ -7811,6 +7687,7 @@
 *.thegreatreorientation.com
 *.thegreensociety.net
 *.theguardian.me
+*.theguardian.shop
 *.theguardiannews.org
 *.theguardlan.com
 *.thehackneyshop.com
@@ -7820,6 +7697,7 @@
 *.theharityhild.buzz
 *.thehavenforautism.org
 *.theheadhunter.net
+*.thehealingoffice.info
 *.thehealthyhomebooks.com
 *.thehealthyrituals.shop
 *.thehelixdominion.com
@@ -7897,8 +7775,6 @@
 *.thelocaldistrict.info
 *.thelucrox-ai.org
 *.theluminousliving.com
-*.thelumyrixscalarai.com
-*.thelumyrixscalarai.net
 *.theluprixapp-ai.org
 *.theluprixapp-gpt.com
 *.theluprixapp-gpt.org
@@ -8012,7 +7888,6 @@
 *.theowlsperch.net
 *.thepacificagroup.com
 *.thepadvegas.com
-*.thepagtrix-ai.org
 *.thepagtrixai-app.com
 *.thepagtrixaiapp.net
 *.thepagtrixaisystem.com
@@ -8058,7 +7933,6 @@
 *.theproxyium.net
 *.thepureharbor.shop
 *.thepursuitecollection.com
-*.thequarterstitch.shop
 *.thequintnewstoday.com
 *.theralogixonline.com
 *.theranikhetcontinental.in
@@ -8078,6 +7952,7 @@
 *.therheinkapitalgpt.com
 *.therheinkapitalgpt.net
 *.therheinkapitalgpt.org
+*.therheinnexusgpt.com
 *.therhevoncrest.com
 *.therhevoncrest.org
 *.therhevoncrest-app.com
@@ -8102,7 +7977,6 @@
 *.theryplonsyncgpt.com
 *.theryplonsyncgpt.net
 *.thesafersearch.com
-*.thesalons.in
 *.thesavonaquantum-gpt.com
 *.thesavrox-path.com
 *.thesavrox-path.org
@@ -8151,8 +8025,10 @@
 *.thesummitlane.shop
 *.thesunnewstoday.com
 *.thesuperachieversaward.online
+*.thetabanking.xyz
 *.thetalvora.shop
 *.thetamarindleafresidency.com
+*.thetaoffice.xyz
 *.thetblock.site
 *.thetech-avenues.com
 *.thetechytalks.com
@@ -8181,8 +8057,6 @@
 *.thetrendskill.com
 *.thetrenqorforgeapp.com
 *.thetrenqorforgeapp.net
-*.thetrexonpivot-gpt.com
-*.thetrexonpivot-gpt.net
 *.thetrexonpivot-gpt.org
 *.thetrexonpivotgpt.com
 *.thetrexonpivotgpt.net
@@ -8232,7 +8106,6 @@
 *.theweblocker.net
 *.theweddingmahotsav.com
 *.thewellnessworld.net
-*.theweltline.shop
 *.thewerkhaus.com
 *.thewertvision-gpt.org
 *.thewertvisiongpt.org
@@ -8280,7 +8153,6 @@
 *.thezykranvaultai.org
 *.thf6ee.cyou
 *.thfdvuw.com
-*.thhoy.com
 *.thicketcatholicinstead.com
 *.thicketsbyice.com
 *.thickindustry.net
@@ -8304,6 +8176,7 @@
 *.thinkonmera.click
 *.thinkseducation.com
 *.thinkskeen.com
+*.thinksparkimpact.com
 *.thinkvergetechnologies.com
 *.thinpcannon.info
 *.third-party.com
@@ -8320,6 +8193,7 @@
 *.thistlegainmere-uk.com
 *.thl-handel.de
 *.thlifureshop.com
+*.thm-iberia.com
 *.thnqemehtyfe.com
 *.tholovaria.com
 *.thomall.shop
@@ -8393,6 +8267,7 @@
 *.threshhold.com
 *.thresumebuilder.com
 *.threxia.click
+*.thrft66.org
 *.thricepeopleasset.com
 *.thrifthailandstore.shop
 *.thriftidom.click
@@ -8401,6 +8276,8 @@
 *.thriftidom.org
 *.thriftidom-uk.pro
 *.thriftivery.com
+*.thriftivery.online
+*.thriftivery.org
 *.thriftivery.pro
 *.thriftivery-ai.net
 *.thriftyhacker.com
@@ -8499,6 +8376,7 @@
 *.ticchoutye.rest
 *.tichairg.com
 *.tichymajetov.net
+*.tickerbriefing.trade
 *.tickeronai.net
 *.ticket-apple.us
 *.ticket-live.asia
@@ -8512,7 +8390,6 @@
 *.tickets-bill.com
 *.tickets-fc.shop
 *.tickets-warsawaisummit.com
-*.ticketshellfest.fr
 *.ticketspectacle.fr
 *.ticketsupport-google.com
 *.ticketswinning.com
@@ -8520,6 +8397,7 @@
 *.tickgamer.com
 *.tickleinclosetried.com
 *.ticktrade.ai
+*.ticocapitalapp.com
 *.ticolands.com
 *.tictoc.live
 *.ticyqob.shop
@@ -8578,6 +8456,7 @@
 *.tigliofondoretrade.com
 *.tigneinsta.rest
 *.tigo-onisu.icu
+*.tigo-points.top
 *.tigomex.com
 *.tigraidtoman.top
 *.tigrbologic.site
@@ -8619,7 +8498,6 @@
 *.tikt88.com
 *.tiktaniovicjse.com
 *.tiktok.asia
-*.tiktok.boo
 *.tiktok.cat
 *.tiktok.kred
 *.tiktok.latino
@@ -8667,11 +8545,11 @@
 *.tiktok-mod-ru.buzz
 *.tiktok-mod1.ru
 *.tiktok-mod1.su
+*.tiktok-mods.online
 *.tiktok-official.love
 *.tiktok-pop.online
 *.tiktok-recvdeo.pro
 *.tiktok-seminar.com
-*.tiktok-shop.online
 *.tiktok-site.ru
 *.tiktok-story-viewer.com
 *.tiktok-streamdj.com
@@ -8688,6 +8566,7 @@
 *.tiktok-war.com
 *.tiktok-wraped.com
 *.tiktok-wrapped.com
+*.tiktok360.top
 *.tiktokclaim.eu
 *.tiktokclaim.org
 *.tiktokio.tools
@@ -8797,7 +8676,6 @@
 *.tinql.com
 *.tinsoikeo.com
 *.tinta-digital.com
-*.tintalmed.com
 *.tinteosseq.store
 *.tintersloggish.com
 *.tintextr.forum
@@ -8806,7 +8684,6 @@
 *.tintuc24h.xyz
 *.tinu.be
 *.tinubuxstanbicsystem.live
-*.tinubuxstanbicsystem.shop
 *.tinvay.vn
 *.tiny.sg
 *.tiny-steps.shop
@@ -8861,6 +8738,7 @@
 *.tiranperfo.store
 *.tirassefpscomplex.cyou
 *.tiredamazingly.com
+*.tiredoffice.shop
 *.tirethrustcasino.com
 *.tirinavoxolano.com
 *.tiringbasin.com
@@ -8914,7 +8792,6 @@
 *.titrelisure-ch.net
 *.titroireprime.pro
 *.tiulpanwogorode24.shop
-*.tiurll.com
 *.tivaronyxit.net
 *.tivfyj.biz
 *.tivi-live.store
@@ -8971,6 +8848,7 @@
 *.tk-perform.de
 *.tk-treuhand.de
 *.tk-whatsapp.com
+*.tk222tracking.world
 *.tk668.com
 *.tk88.com
 *.tk88-live.cloud
@@ -9009,7 +8887,6 @@
 *.tldrnet.top
 *.tle-live.com
 *.tljikqcijttf.com
-*.tlmco.org
 *.tln-transport.de
 *.tlnvault.com
 *.tlojirnb.shop
@@ -9044,6 +8921,7 @@
 *.tnamcot.com
 *.tnatisa.shop
 *.tnatisan.shop
+*.tnc-head-office.com
 *.tnccb.com
 *.tnevuluw.biz
 *.tnews.day
@@ -9113,6 +8991,7 @@
 *.toflex.net
 *.toflex-ai.com
 *.togatpasco.store
+*.togel178.info
 *.togelhongkong.life
 *.togelhongkongpools1.com
 *.togelmania.org
@@ -9126,6 +9005,7 @@
 *.togetheroffway.com
 *.togglemark.net
 *.toggletools.com
+*.togi-live.com
 *.togioilrefinery.eu
 *.togtokh.dev
 *.tohifiigoxi.pro
@@ -9216,13 +9096,13 @@
 *.tolvixena.shop
 *.tolvynrendmere.click
 *.tom-amazon.com
+*.tom-par.shop
 *.tomadamsenergy.com
 *.toman-office.tech
 *.tomascapital.net
 *.tomasubiera.com
 *.tomaszrabinski.pl
 *.tomathoki-live.live
-*.tomato-live.cfd
 *.tomatoglitterstrategic.com
 *.tomck.com
 *.toments.com
@@ -9262,13 +9142,13 @@
 *.ton-hurt.pl
 *.ton-telegram.network
 *.tonabank.com
+*.tonbanking.xyz
 *.tonbooking.xyz
 *.tonceiling.xyz
 *.tondating.xyz
 *.tondeusediscount.com
 *.tondex.click
 *.tondratex.com
-*.tondratex.digital
 *.tonedo.de
 *.tonemeadowvivid.bond
 *.tong-whatsapp.com
@@ -9309,6 +9189,7 @@
 *.toolkomp.com
 *.toolsbuybuybuy.shop
 *.toolsde.com
+*.toolset17.tools
 *.toolshub360.com
 *.toolsmonster.com
 *.toolsonline-eu.shop
@@ -9365,6 +9246,7 @@
 *.topbit.biz
 *.topblockchainsolutions.nl
 *.topblogger.xyz
+*.topbloggers.xyz
 *.topbrennstoffe.de
 *.topbrokersranking.com
 *.topcasinossite.com
@@ -9494,7 +9376,6 @@
 *.toravello.com
 *.toravelys.com
 *.toravelysai.org
-*.toravelysaisoftware.digital
 *.toravelysaisolution.pro
 *.toravelysia.sbs
 *.torayche.com
@@ -9518,10 +9399,12 @@
 *.tordoganancio.net
 *.tordogananciotrade.com
 *.toreatarif.casa
+*.toren-groeivonk.club
 *.toren-groeivonk.net
 *.toren-vermogelaat.live
 *.torenbloeiersdom.com
 *.torengroeivonk.live
+*.torengroeivonk.vip
 *.torenvermogelaat.net
 *.torenvermogelaat-be.pro
 *.torevani.com
@@ -9591,7 +9474,6 @@
 *.tortuga-slots.fr
 *.tortugaplay.fr
 *.tortumotor.online
-*.torustassel.shop
 *.torvaladvisory.store
 *.torvaltis.space
 *.torvaniqai.net
@@ -9665,7 +9547,6 @@
 *.tothemars.top
 *.totidow.info
 *.toto-google.com
-*.toto-live.app
 *.toto-naver.com
 *.totohongkongpools4d.com
 *.totrendybags.com
@@ -9689,7 +9570,6 @@
 *.toughtraveler.live
 *.touhoku.me
 *.toukoucity.to
-*.toulouse-fc.fr
 *.tour375.com
 *.tourbooking.cn
 *.tourdelivery.xyz
@@ -9748,6 +9628,7 @@
 *.toydelivery.xyz
 *.toyforsale.com
 *.toyfunrealm.com
+*.toyibslotmarvel.biz
 *.toyotamotor.com
 *.toyotaservicelanes.com
 *.toyotawindowsticker.com
@@ -9788,7 +9669,6 @@
 *.tqpo.uk
 *.tqrb-whatsapp.com
 *.tqtabexgyuqel.space
-*.tqwzlne.top
 *.tqzxl.shop
 *.tr-suwen.shop
 *.tr-usual.com
@@ -9816,11 +9696,17 @@
 *.tracivexsurgeai.com
 *.track-deutschepost.de
 *.track-map.top
-*.track-pl.live
-*.track-qf.com
-*.track-qo.com
-*.track-qu.com
 *.track-victoriadates.com
+*.track-wb.com
+*.track-wc.com
+*.track-wf.com
+*.track-wj.com
+*.track-wk.com
+*.track-wl.com
+*.track-wn.com
+*.track-wv.com
+*.track-wx.com
+*.track-wz.com
 *.track01.top
 *.track100akpro.shop
 *.track718.us
@@ -9864,6 +9750,8 @@
 *.tracking-pillow.cyou
 *.tracking-pillow.sbs
 *.tracking-relais.info
+*.tracking-retours.help
+*.tracking-spinforme.com
 *.tracking-tut.ru
 *.tracking-updatesmygps.click
 *.tracking-your-vin.here
@@ -9878,7 +9766,6 @@
 *.trackingbotshurun.ru
 *.trackingbox.xyz
 *.trackingcafe.xyz
-*.trackingcargo.ru
 *.trackingcbd.xyz
 *.trackingchat.xyz
 *.trackingclub.xyz
@@ -9932,12 +9819,10 @@
 *.trackingtalk.xyz
 *.trackingteam.xyz
 *.trackingtime.xyz
-*.trackingtrns.com
 *.trackingtube.xyz
 *.trackingvpn.xyz
 *.trackingwife.xyz
 *.trackkantrexcap.digital
-*.trackkinrix600.digital
 *.trackkionexxp.pro
 *.tracklyfast.com
 *.trackmedia.site
@@ -9973,7 +9858,6 @@
 *.trade-ai-de-ypf.com
 *.trade-call.com
 *.trade-dex.net
-*.trade-easeai.click
 *.trade-edge.net
 *.trade-fluxa-5software.com
 *.trade-gpt-app.digital
@@ -10011,7 +9895,6 @@
 *.tradeapptrade.com
 *.tradearmanielitetrade.com
 *.tradeavapro.com
-*.tradebeta.digital
 *.tradebitproaitrade.com
 *.tradecapexapp.com
 *.tradecapital.net
@@ -10045,6 +9928,7 @@
 *.tradegptplatform.com
 *.tradegpttrade.com
 *.tradegpttrade.net
+*.tradeholdinvest.com
 *.tradeki.pro
 *.tradeki-ai.com
 *.tradelibreacademy.com
@@ -10139,6 +10023,7 @@
 *.tradesverge.com
 *.tradethishouse.com
 *.tradetoinvest.com
+*.tradetrc.com
 *.tradevanta4.com
 *.tradevaulttrade.com
 *.tradevector.live
@@ -10197,7 +10082,6 @@
 *.tradinggruppe.com
 *.tradingminus8ai.digital
 *.tradingpool.io
-*.tradingsignalsai.pro
 *.traditionalnativegames.org
 *.traditioncasino-online.de
 *.traditionellertee.com
@@ -10357,6 +10241,7 @@
 *.transdating-deutschland.click
 *.transdating-schweiz.click
 *.transdatingcanada.click
+*.transdatingusa.click
 *.transdipno.online
 *.transfer.sh
 *.transfergocompany.com
@@ -10382,7 +10267,6 @@
 *.transmalef.store
 *.transmapp.com
 *.transmercasa.com
-*.transmissometeaarshooter.info
 *.transmisstek.com
 *.transmit-whatsapp.com
 *.transmittedcontagiousbench.com
@@ -10435,6 +10319,7 @@
 *.traslochi-europa.it
 *.trasnfrago.store
 *.trasupr.com
+*.trasvilox.tech
 *.trasviloxai.pro
 *.trasviloxtrade.com
 *.tratobid.com
@@ -10522,7 +10407,6 @@
 *.trefaziken.com
 *.trefl-toys.com
 *.trefonange.com
-*.trefonange.net
 *.trefonange-ai.net
 *.treibhausshop.de
 *.treidenixplatform.com
@@ -10616,6 +10500,7 @@
 *.tresorbit.com
 *.tresorcime.net
 *.tresorcime.shop
+*.tresorcime-fr.org
 *.tresoriance.net
 *.tresoriance.pro
 *.tresoriergaina.shop
@@ -10643,7 +10528,6 @@
 *.treuzinsorplatform.com
 *.trevalume.com
 *.trevandio.it
-*.trevandio.online
 *.trevandrixa-ai.com
 *.trevaneliq.com
 *.trevask.vip
@@ -10651,13 +10535,13 @@
 *.trevian.digital
 *.treviason.com
 *.treviloxanopro.pro
+*.trevion-ai.com
 *.trevionte.digital
 *.treviontepro.net
 *.treviro.us
 *.trevixa.vip
 *.trevmok.shop
 *.trevonaro.com
-*.trevonixagpt.digital
 *.trevorniq.com
 *.trevsautomotive.com
 *.trevunaly.com
@@ -10961,7 +10845,6 @@
 *.tropyespro.casa
 *.troquevande.app
 *.troquevande.com
-*.troquevande.shop
 *.troquevande-fr.pro
 *.troscxz.bond
 *.troubledistinctly.com
@@ -10991,6 +10874,7 @@
 *.troythomasatl.com
 *.trozen.info
 *.trr59rrt.com
+*.trredoffice.shop
 *.trripwire.com
 *.trsivanceai.live
 *.trsivanceai-fr.live
@@ -11020,6 +10904,7 @@
 *.true-bb.com
 *.true-date.eu
 *.true-delivery.com
+*.true-north-capital.org
 *.true-ph.com
 *.true-pp.com
 *.true-weightlose.com
@@ -11040,7 +10925,6 @@
 *.trueledgewick.digital
 *.trueledgewick.pro
 *.truelstyca.com
-*.truemarkratings.cyou
 *.truemeritbanwick.store
 *.truenat.bid
 *.truenocapitivo.net
@@ -11059,6 +10943,7 @@
 *.truerestedge.net
 *.truesigning.xyz
 *.truestar.digital
+*.truestellindex.space
 *.trueswapstakery.net
 *.truetech.digital
 *.trueteenclips.com
@@ -11066,7 +10951,6 @@
 *.truethriftavence.shop
 *.truevaluepro.com
 *.truevestoworthen.biz
-*.truevestoworthen.click
 *.truevestoworthen.pro
 *.trueworthimery.net
 *.trueyielderscore.com
@@ -11127,6 +11011,7 @@
 *.truly0-labore28.cfd
 *.truly0-laudantium42.cfd
 *.truly0-nisi31.cfd
+*.truly0-nobis4.cfd
 *.truly0-odio40.cfd
 *.truly0-odit83.cfd
 *.truly0-perferendis10.cfd
@@ -11167,6 +11052,7 @@
 *.truly1-distinctio67.cfd
 *.truly1-dolor46.cfd
 *.truly1-dolorem26.cfd
+*.truly1-dolorem62.cfd
 *.truly1-doloremque66.cfd
 *.truly1-ea23.cfd
 *.truly1-ea35.cfd
@@ -11177,12 +11063,12 @@
 *.truly1-in62.cfd
 *.truly1-incidunt22.cfd
 *.truly1-inventore3.cfd
+*.truly1-iusto80.cfd
 *.truly1-labore27.cfd
 *.truly1-laudantium22.cfd
 *.truly1-natus75.cfd
 *.truly1-nihil26.cfd
 *.truly1-nihil96.cfd
-*.truly1-nisi92.cfd
 *.truly1-non17.cfd
 *.truly1-non45.cfd
 *.truly1-numquam10.cfd
@@ -11260,6 +11146,7 @@
 *.truly2-reprehenderit2.cfd
 *.truly2-rerum74.cfd
 *.truly2-sapiente8.cfd
+*.truly2-sed80.cfd
 *.truly2-similique85.cfd
 *.truly2-sit56.cfd
 *.truly2-sunt23.cfd
@@ -11267,6 +11154,7 @@
 *.truly2-totam21.cfd
 *.truly2-ullam26.cfd
 *.truly2-ut17.cfd
+*.truly2-ut34.cfd
 *.truly2-ut89.cfd
 *.truly2-vero67.cfd
 *.truly2-voluptas25.cfd
@@ -11318,6 +11206,7 @@
 *.truly3-ut23.cfd
 *.truly3-ut65.cfd
 *.truly3-veniam11.cfd
+*.truly3-voluptas54.cfd
 *.truly3-voluptas99.cfd
 *.truly3-voluptatibus98.cfd
 *.truly4-a96.cfd
@@ -11384,11 +11273,13 @@
 *.truly4-totam99.cfd
 *.truly4-unde30.cfd
 *.truly4-ut3.cfd
+*.truly4-veritatis58.cfd
 *.truly4-voluptatem57.cfd
 *.truly5-accusantium7.cfd
 *.truly5-adipisci99.cfd
 *.truly5-alias42.cfd
 *.truly5-animi83.cfd
+*.truly5-at44.cfd
 *.truly5-blanditiis85.cfd
 *.truly5-consectetur67.cfd
 *.truly5-consequuntur67.cfd
@@ -11396,6 +11287,7 @@
 *.truly5-deleniti45.cfd
 *.truly5-deserunt79.cfd
 *.truly5-dicta19.cfd
+*.truly5-dolor62.cfd
 *.truly5-doloremque15.cfd
 *.truly5-doloremque33.cfd
 *.truly5-doloribus9.cfd
@@ -11404,7 +11296,6 @@
 *.truly5-eos75.cfd
 *.truly5-error80.cfd
 *.truly5-et26.cfd
-*.truly5-eum95.cfd
 *.truly5-excepturi61.cfd
 *.truly5-excepturi9.cfd
 *.truly5-facilis83.cfd
@@ -11445,7 +11336,7 @@
 *.truly6-accusantium11.cfd
 *.truly6-adipisci26.cfd
 *.truly6-commodi6.cfd
-*.truly6-consectetur2.cfd
+*.truly6-consequatur1.cfd
 *.truly6-consequuntur43.cfd
 *.truly6-corrupti67.cfd
 *.truly6-corrupti84.cfd
@@ -11498,6 +11389,7 @@
 *.truly6-sed84.cfd
 *.truly6-sequi12.cfd
 *.truly6-tempora54.cfd
+*.truly6-tempore11.cfd
 *.truly6-veritatis30.cfd
 *.truly6-veritatis33.cfd
 *.truly6-voluptate5.cfd
@@ -11541,6 +11433,7 @@
 *.truly7-molestiae55.cfd
 *.truly7-nisi57.cfd
 *.truly7-nisi60.cfd
+*.truly7-nulla66.cfd
 *.truly7-nulla74.cfd
 *.truly7-odio39.cfd
 *.truly7-odio93.cfd
@@ -11567,9 +11460,12 @@
 *.truly7-ut39.cfd
 *.truly7-ut46.cfd
 *.truly7-veniam53.cfd
+*.truly7-veritatis9.cfd
 *.truly7-vero40.cfd
 *.truly7-voluptas79.cfd
+*.truly7-voluptate62.cfd
 *.truly7-voluptatem57.cfd
+*.truly7-voluptatem61.cfd
 *.truly8-ad24.cfd
 *.truly8-adipisci15.cfd
 *.truly8-adipisci85.cfd
@@ -11622,6 +11518,7 @@
 *.truly8-qui23.cfd
 *.truly8-qui85.cfd
 *.truly8-quia87.cfd
+*.truly8-quibusdam18.cfd
 *.truly8-quos1.cfd
 *.truly8-quos60.cfd
 *.truly8-recusandae30.cfd
@@ -11646,6 +11543,7 @@
 *.truly9-dicta37.cfd
 *.truly9-dolorem39.cfd
 *.truly9-ea29.cfd
+*.truly9-ea68.cfd
 *.truly9-eligendi16.cfd
 *.truly9-est42.cfd
 *.truly9-est75.cfd
@@ -11676,7 +11574,7 @@
 *.truly9-quasi27.cfd
 *.truly9-qui15.cfd
 *.truly9-quos67.cfd
-*.truly9-rerum24.cfd
+*.truly9-rerum64.cfd
 *.truly9-rerum70.cfd
 *.truly9-rerum87.cfd
 *.truly9-saepe38.cfd
@@ -11722,7 +11620,6 @@
 *.trustaris-gpt.com
 *.trustaris-gpt.live
 *.trustbalancetrade.com
-*.trustbridgemarket.com
 *.trustconnectsoftware.com
 *.trustcryptocard.click
 *.trustean-gpt.com
@@ -11760,11 +11657,11 @@
 *.trusteverything.de
 *.trustevixa.org
 *.trustevixa-ai.com
+*.trustevixa-ai.net
 *.trustevixa2.net
 *.trustforex-pt.live
 *.trustforexcryptotrading.live
 *.trustfunds-ai.com
-*.trustfunds-pt.com
 *.trustfunds-ro.org
 *.trustfunds-spain.top
 *.trustfundsholdings.com
@@ -11779,6 +11676,7 @@
 *.trustorment.net
 *.trustpads.fi
 *.trustpharm.to
+*.trustpharmsonline.com
 *.trustprotocol.online
 *.trustrise-ltd.com
 *.trustsentry.org
@@ -11820,10 +11718,10 @@
 *.truyentranhtuan.com
 *.trvalapoructel.store
 *.trvcxzf.bond
-*.trvstze.bond
 *.trwallokatownia.org
 *.trwl1.com
 *.trx-mixer.com
+*.trxbanking.xyz
 *.trxdynis.com
 *.trxmatrixtrx.net
 *.trxmatrixtrx-dk.com
@@ -11863,10 +11761,10 @@
 *.tryleake.world
 *.trylkublade.site
 *.trymurvoxit.shop
-*.trymurvoxitsoftware.com
 *.tryoffers.net
 *.trypurisaki.com
 *.tryrev360.com
+*.trysolara.store
 *.trysorelle.com
 *.tryspaceblyoffice.info
 *.trystanaslattery.shop
@@ -11901,7 +11799,6 @@
 *.tsglobal68.asia
 *.tshfc.com
 *.tsk-group-office.site
-*.tslastockinvsting.shop
 *.tsldada.pl
 *.tsrt.xyz
 *.tsrw-live.online
@@ -11956,7 +11853,6 @@
 *.tubevay.com
 *.tubexxxone.com
 *.tubocuraqqrines.info
-*.tubtoshowerconversionsfinder41.cyou
 *.tubularservices.com
 *.tubulmario.cyou
 *.tucafoh.com
@@ -12022,7 +11918,6 @@
 *.tumoracerebrala.com
 *.tunai4dgame.com
 *.tunaslink4d-4.sbs
-*.tunay.me
 *.tunbridgewellsbusinessawards.uk
 *.tundevelluckeed.com
 *.tundracapithorn.com
@@ -12072,7 +11967,6 @@
 *.turbforce.site
 *.turbifund1000.net
 *.turbilhaotrade.com
-*.turbinecoredig.com
 *.turbium.site
 *.turblabsdock.site
 *.turbledgerribenguo.net
@@ -12112,7 +12006,6 @@
 *.turbulent-divide.com
 *.turbvault.net
 *.turbvaultexa.site
-*.turcbezpech.buzz
 *.turdonaludaro.com
 *.turekznak.info
 *.turekznak.top
@@ -12138,6 +12031,7 @@
 *.turkifsaclub227.sbs
 *.turkifsaclub232.sbs
 *.turkifsaclub233.sbs
+*.turkifsaclub237.sbs
 *.turkishairines.info
 *.turkishlegacy.digital
 *.turkishsilverwholesale.com
@@ -12158,8 +12052,6 @@
 *.turkzone122-live.lat
 *.turmericgold.uk
 *.turmestory.de
-*.turna-kazancay.net
-*.turna-kazancay.org
 *.turnadsonline.com
 *.turnakazancay.live
 *.turnakazancay.net
@@ -12202,13 +12094,13 @@
 *.tutelana.com
 *.tutelanca.net
 *.tutelanca.vip
+*.tutelanca-ai.net
 *.tutelanca-app.com
 *.tutelanca-pt.com
 *.tuterrara.site
 *.tutorbooking.xyz
 *.tutorial-whatsapp.com
 *.tutoriel-quetes.pro
-*.tutoringbooking.icu
 *.tutoroffice.xyz
 *.tuttauscio.casa
 *.tuttocio.pro
@@ -12411,7 +12303,6 @@
 *.twywell.digital
 *.txczrsf.bond
 *.txczrsu.bond
-*.txczstr.bond
 *.txgamedayrazorbacks.com
 *.txhgxqic.shop
 *.txjnd2940637fafa.com
@@ -12423,8 +12314,6 @@
 *.txt-apple.com
 *.txtconverters.com
 *.txtx.jp
-*.txzvrns.bond
-*.txzvrsn.bond
 *.tyazhelyy-lyuks-live.click
 *.tyburnpenalty.com
 *.tychelogistics.com
@@ -12510,8 +12399,10 @@
 *.tzoskudran-spain.sbs
 *.tzpzc.com
 *.tzrwh.com
+*.tzutuitine.casa
 *.tzuw-whatsapp.com
 *.tzvpn.site
+*.u.gy
 *.u--to-u.com
 *.u-ai.vip
 *.u-collab.land
@@ -12529,10 +12420,10 @@
 *.u4qg5n3.garden
 *.u75rx9.click
 *.u7buycom.help
+*.u888-live.net
 *.u888t8.com
 *.u888vnd.com
 *.u8guo-ji.com
-*.u8hip.com
 *.u8riu7r.lol
 *.u9b5crt.garden
 *.ua-logistics.com
@@ -12604,7 +12495,6 @@
 *.udj3bvelzre.sbs
 *.udjelovnica-ai.com
 *.udjelovnica-hr.com
-*.udjelovnicasystem.digital
 *.udmerek.shop
 *.udoke.com
 *.udp-whatsapp.com
@@ -12620,8 +12510,8 @@
 *.uegonhnxbiyrc.website
 *.uejgdopjiyxnnvws.com
 *.uevrpr.biz
-*.ueya.mx
 *.ueyfydxl.shop
+*.ueytnesapxcal.online
 *.uf2afsr.garden
 *.ufaclub24-live.lat
 *.ufaexpert.com
@@ -12654,7 +12544,7 @@
 *.ugg-store.uk
 *.ugg66.com
 *.uggat.at
-*.uggfrance.fr
+*.uggbuty.pl
 *.uggonline.fr
 *.uggshop.fr
 *.uggweb.com
@@ -12663,6 +12553,7 @@
 *.ugoldenharbi.pro
 *.ugonex.com
 *.ugrofinance.com
+*.ugslot-yesgacor.com
 *.ugsomdiffi.store
 *.ugsome-troke.shop
 *.ugsznkchr.net
@@ -12712,6 +12603,7 @@
 *.uk-trd.investments
 *.uk-tweed-jackets.com
 *.ukacclmza.net
+*.ukankingwithea.com
 *.ukapp71aiuk.com
 *.ukashbrookridge.com
 *.ukashcedarfield.com
@@ -12726,11 +12618,9 @@
 *.ukashridgepark.com
 *.ukashriverstone.com
 *.ukashwillowpoint.com
-*.ukashwoodterrace.com
 *.ukbirchgrovelane.com
 *.ukbirchstone.com
 *.ukbirchstonefield.com
-*.ukbirchwoodlane.com
 *.ukbirchwoodplace.com
 *.ukbrightfieldzone.com
 *.ukbrightmeadow.com
@@ -12748,7 +12638,6 @@
 *.ukcedarpointway.com
 *.ukcedarstonepark.com
 *.ukcedarstoneway.com
-*.ukcedarvalelane.com
 *.ukchatnet.online
 *.ukdating.live
 *.ukdatingsite.click
@@ -12797,7 +12686,6 @@
 *.ukkirix.com
 *.uklad61.help
 *.ukladamy.com
-*.uklakeshoreridge.com
 *.uklakesidegrove.com
 *.uklakesidehaven.com
 *.uklakesidepoint.com
@@ -12810,7 +12698,6 @@
 *.ukmaplefieldway.com
 *.ukmaplegrovepoint.com
 *.ukmapleridgehub.com
-*.ukmaplewoodfield.com
 *.ukmeadowbrookhub.com
 *.ukmeadowbrooklane.com
 *.ukmeadowbrookview.com
@@ -12832,7 +12719,6 @@
 *.ukoakmeadowhub.com
 *.ukoakmeadowview.com
 *.ukoakridgegarden.com
-*.ukoakridgehill.com
 *.ukoakridgehub.com
 *.ukoakridgezone.com
 *.ukoakstonecross.com
@@ -12847,13 +12733,14 @@
 *.ukpinecrestpark.com
 *.ukpinecrestview.com
 *.ukpineharborlane.com
-*.ukpinehillgrove.com
 *.ukpinehollowpark.com
 *.ukpinevaleplace.com
 *.ukportableac.shop
 *.ukrain.pl
+*.ukraine-ua.com
 *.ukrainedrop.top
 *.ukrainelady.net
+*.ukraineregionalclearanceoffice.info
 *.ukrainian-poetry.com
 *.ukrainianhorseriding.com
 *.ukrainskiportal.pl
@@ -12882,7 +12769,6 @@
 *.ukspringfieldgrove.com
 *.ukstmalls.xyz
 *.ukstonebridgehub.com
-*.ukstonebridgeview.com
 *.ukstonefieldhub.com
 *.ukstonefieldlane.com
 *.ukstonefieldpark.com
@@ -12899,7 +12785,6 @@
 *.ukwestmeadowpark.com
 *.ukwillowbrookway.com
 *.ukwillowcreekview.com
-*.ukwillowcreekway.com
 *.ukwillowfieldhub.com
 *.ukwillowfieldlane.com
 *.ukwillowfieldway.com
@@ -12971,7 +12856,6 @@
 *.ultramegaslots.com
 *.ultraminimallyinvasive.com
 *.ultraniaq.com
-*.ultraoabl.info
 *.ultraofficer.xyz
 *.ultraseve.top
 *.ultrasonica.info
@@ -13006,7 +12890,6 @@
 *.ulusal-yatirim-programi.live
 *.ulvandorex.shop
 *.ulvandreko.shop
-*.ulvaskaro.pro
 *.ulven.forum
 *.ulvenzki.net
 *.ulveranio.shop
@@ -13049,23 +12932,19 @@
 *.umettparte.store
 *.umevia.com
 *.umexesong.xyz
-*.umezawa-office.com
 *.umidinonme.casa
 *.uminify.com
 *.umjertechnologies.com
 *.ummannakliye.com
 *.umnsrx.net
-*.umqero.shop
 *.umrabooking.app
 *.umrahajjonline.com
 *.umrahbooking.app
 *.umymall.com
 *.umzuege-europa.de
 *.umzug-moedling.at
-*.unabbptnesses.info
 *.unable.download
 *.unacorabba.store
-*.unadjppusted.info
 *.unagingvb.shop
 *.unagrbenef.casa
 *.unamadista.rest
@@ -13240,6 +13119,7 @@
 *.uninstalltooll.ru
 *.uninttremo.store
 *.uninvitedenvious.com
+*.unioffice.xyz
 *.union-ai.shop
 *.union-ai-fr.com
 *.union-kreditbk.com
@@ -13335,7 +13215,6 @@
 *.unityx-ai.com
 *.unityxprofit.digital
 *.unityxprofit.net
-*.univ-pucvl.fr
 *.univerfiles.com
 *.universalconnectivity.com
 *.universalesdeskandia.live
@@ -13347,7 +13226,6 @@
 *.universe.wf
 *.universeshop.eu
 *.universite-bordeaux-montaigne.fr
-*.universitegustaveeiffel.fr
 *.universjouets.com
 *.univexim.pl
 *.univrm.com
@@ -13376,7 +13254,6 @@
 *.unlocky.org
 *.unlocky.xyz
 *.unltdentertainment.co
-*.unlterra-gmbh.de
 *.unluckyrecent.com
 *.unlucnonas.casa
 *.unmanparod.casa
@@ -13392,7 +13269,6 @@
 *.unobsstase.store
 *.unofficialtwrp.com
 *.unogasolineras.com
-*.unoplayy.com
 *.unostroagesdeel.cc
 *.unoventaxi.shop
 *.unownbanking.xyz
@@ -13401,7 +13277,6 @@
 *.unoworldplay.com
 *.unparalleled.shop
 *.unpatsemip.click
-*.unpayoffldger.org
 *.unpbe.com
 *.unpebteolo.store
 *.unpedvitri.casa
@@ -13495,7 +13370,6 @@
 *.update-acrobatdc.shop
 *.update-apple.com
 *.update-crowdstrike.com
-*.update-delivery-information.pro
 *.update-godaddy.art
 *.update-godaddy.business
 *.update-godaddy.click
@@ -13509,16 +13383,13 @@
 *.update-netflix.com
 *.update-notif.com
 *.update-sentinelone.com
-*.update-services.top
 *.update-whatsapp.app
 *.update-wps.com
 *.updatebazar.com
 *.updatechrllom.com
-*.updatedeliverypostca.info
 *.updateenow.com
 *.updatelinux.org
 *.updatemicfosoft.com
-*.updatemobilee.com
 *.updatemybilling.com
 *.updatenow.pro
 *.updater.news
@@ -13557,6 +13428,7 @@
 *.uplandquaystore.shop
 *.uplandsignal.digital
 *.uplevelreward.com
+*.uplexo.com
 *.upliftrenewables.cc
 *.uplink-whatsapp.com
 *.uplinkpro.vip
@@ -13580,12 +13452,13 @@
 *.ups-packaging.delivery
 *.upsbezahlung.com
 *.upscale-kolo.com
+*.upscalumoffice.website
+*.upscalumoffice.xyz
 *.upscom-tracking.xyz
 *.upsetdashedupset.com
 *.upsidejolly.com
 *.upsjob.com
 *.upskirtlive.com
-*.upspinz1.fr
 *.upstandingwinnerjet.com
 *.upstatecardshow.com
 *.upstockinvestment.com
@@ -13617,7 +13490,6 @@
 *.urban-trek.shop
 *.urbanalertgrid.com
 *.urbancityoutlet.shop
-*.urbancloft.shop
 *.urbancollectionoficial.com
 *.urbanfluxhub.pro
 *.urbanforgeq.shop
@@ -13812,6 +13684,7 @@
 *.uscic.com
 *.usconstitutionweek.org
 *.usd8811.com
+*.usdcbanking.xyz
 *.usdcbtc.cc
 *.usdcdating.xyz
 *.usdcevent.com
@@ -13858,6 +13731,7 @@
 *.userieza.com
 *.userimmediate.com
 *.usersmp.com
+*.usersso.com
 *.usertech.org
 *.usertophone.com
 *.userun-whatsapp.com
@@ -13892,13 +13766,11 @@
 *.usps-dmvinteger.cfd
 *.usps-packages-support.com
 *.uspsfcuidt.info
-*.uspsstampsendicia.com
 *.ussatrasb.store
 *.usstokyo.net
 *.usteam-amazon.com
 *.ustennisaccessories.com
 *.ustransdating.click
-*.usuariomaster.live
 *.usucastrog.store
 *.usunwirusa.pl
 *.usuredecaf.casa
@@ -13909,6 +13781,7 @@
 *.ut-google.com
 *.utahairline.com
 *.utahpower.com
+*.utargowinaai.net
 *.utccommercial.us
 *.ute-invest.com
 *.uteinvest.digital
@@ -13942,6 +13815,7 @@
 *.utxptgyqxnjff.online
 *.uu-office.com
 *.uu88-live.cloud
+*.uu88-live.net
 *.uuaaz.com
 *.uufxablr.shop
 *.uuidtsinc.net
@@ -14000,7 +13874,6 @@
 *.uwnx.click
 *.uwoaptee.com
 *.uwon77.co
-*.uwsuss.top
 *.uwu.ai
 *.uxcygfjshnglshg.shop
 *.uxdom.com
@@ -14080,6 +13953,7 @@
 *.vacamuertatrade.com
 *.vacamy.com
 *.vacancieswithsirnashy.online
+*.vacancy-new-office.monster
 *.vacancyoncall.com
 *.vacancyreverenceflattering.com
 *.vacantes-home-office-latam.com
@@ -14088,13 +13962,11 @@
 *.vacuumintendedinhale.com
 *.vadamaxiotrade.com
 *.vadeleim.biz
-*.vadelenor.net
 *.vadelenor-ai.net
 *.vadelenortech.digital
 *.vadelesim-app.digital
 *.vadeliyet.click
 *.vadeliyet.net
-*.vadeliyet-tr.live
 *.vadiandonanet.com
 *.vadirisikuve.com
 *.vadokyo.pro
@@ -14138,7 +14010,6 @@
 *.vakunemuzeluku.info
 *.val-creditance-fr.com
 *.val-fortunange.org
-*.val-rande.online
 *.valahiasolutions.com
 *.valcorendorio.net
 *.valcreditance.pro
@@ -14195,12 +14066,11 @@
 *.valerianne-montreval.cfd
 *.valeridgetalnix.com
 *.valerisenergytech.com
-*.valerisoire.com
 *.valerisoire.net
 *.valerisoire-ai.com
 *.valerisoire-ai.net
 *.valerisoire-ai.org
-*.valerisoirefr.com
+*.valerisoire-fr.net
 *.valeron-ai-app.site
 *.valetoverdue.com
 *.valeuran-creditac.shop
@@ -14236,6 +14106,7 @@
 *.valigrid.site
 *.valikor.com
 *.valimoreza.digital
+*.valimorica.org
 *.valimorica-es.com
 *.valimorica-es.pro
 *.valimuvblock.site
@@ -14371,7 +14242,6 @@
 *.valorumtrade.com
 *.valorya.digital
 *.valoryielode.store
-*.valorysance.shop
 *.valoryzex.net
 *.valoventixai.digital
 *.valoventixai-app.com
@@ -14391,6 +14261,7 @@
 *.valtena-sorevia.net
 *.valtenorax.live
 *.valtenorax.net
+*.valtenorax.top
 *.valthae.com
 *.valtorencapital.digital
 *.valtoreno.shop
@@ -14419,7 +14290,6 @@
 *.valtrynsync.com
 *.valtrynsync.net
 *.valuaison.digital
-*.valuaison.online
 *.valuebilling.xyz
 *.valuebooking.xyz
 *.valueceiling.xyz
@@ -14440,7 +14310,6 @@
 *.valutimone.pro
 *.valutimone.tech
 *.valutimone-it.live
-*.valutimone-it.net
 *.valutixitalia.digital
 *.valutixitaliatrade.com
 *.valutorre.click
@@ -14489,8 +14358,6 @@
 *.vandelixio-it.live
 *.vandelixio-tech.pro
 *.vandelor.online
-*.vanderisio.net
-*.vanderisio.online
 *.vandexio.live
 *.vandexio-app.com
 *.vandexio-it.live
@@ -14563,9 +14430,9 @@
 *.vantera-oxilan-mx.com
 *.vanterlo.com
 *.vanterp.pl
-*.vanterra-capital.live
 *.vanterra-capital.net
 *.vanterrawarszawa.com
+*.vantex-finance.org
 *.vantfleet.site
 *.vantheon-lux.online
 *.vantheonlux.live
@@ -14648,7 +14515,6 @@
 *.varklen.shop
 *.varlasim-ai.com
 *.varliklanis.com
-*.varliklanis.live
 *.varlikvizyon.live
 *.varlikvizyon.pro
 *.varm-markedvik.live
@@ -14798,7 +14664,6 @@
 *.vaultimary.net
 *.vaultixcapitalbank.net
 *.vaultkapitstead.org
-*.vaultmerefx.space
 *.vaultoxia.org
 *.vaultoxia-ai.org
 *.vaultsystemfxsoftware.click
@@ -14844,7 +14709,6 @@
 *.vaytiennganhang.net
 *.vaytienonline.app
 *.vayufundthorn.com
-*.vayv.top
 *.vazemevafitakokilo.life
 *.vazmurelqio.shop
 *.vazowin.com
@@ -14885,11 +14749,9 @@
 *.vdel-electromenager.com
 *.vdnth.info
 *.vdo9cp.top
-*.vdyuco.cc
 *.ve-fink.com
 *.vealedincite.com
 *.vealsithe.com
-*.vealthanceai.live
 *.vebo.live
 *.vebo-live-ttbd.homes
 *.vebo-tv-live.online
@@ -14913,7 +14775,6 @@
 *.vectnovapro.net
 *.vectobitrendo.net
 *.vectoratrade.net
-*.vectorblockix.store
 *.vectorcraft.run
 *.vectordigital.digital
 *.vectordigital.shop
@@ -14921,7 +14782,6 @@
 *.vectorholdingoptions.net
 *.vectorinjector.com
 *.vectoroffice.xyz
-*.vectorpro-app.shop
 *.vectorroute.space
 *.vectorstrategies.com
 *.vectorvestplatform.de
@@ -14951,7 +14811,6 @@
 *.veenboldmeer.com
 *.veenboldmeer.shop
 *.veenboldmeer-nl.com
-*.veepee-fr.com
 *.veertua.com
 *.veespin.net
 *.veezy.site
@@ -14969,6 +14828,7 @@
 *.vegakapiture.shop
 *.vegalforniture.it
 *.vegamovies.living
+*.vegamovies5.asia
 *.vegamovies7.asia
 *.vegan-bag.shop
 *.vegan-food-company.com
@@ -14978,7 +14838,6 @@
 *.vegashero-live.nl
 *.vegasnovaglobal.com
 *.vegasoffice.xyz
-*.vegasplus-experience.fr
 *.vegaspluscasinos.fr
 *.vegasplusseconnecterfrance.fr
 *.vegasplustemoignages.fr
@@ -15079,7 +14938,6 @@
 *.veldorra.online
 *.veldraken-osmeriq.com
 *.veldrum.shop
-*.veldruno.digital
 *.veldsmalpr.casa
 *.veldun.shop
 *.veldunc0ldtrade.com
@@ -15105,8 +14963,6 @@
 *.velkora.click
 *.velkoranga.com
 *.velkouri.click
-*.vellagrandi.live
-*.vellagrandi.online
 *.vellarisliving.com
 *.vellermont.shop
 *.velletubic.store
@@ -15126,7 +14982,6 @@
 *.velmorasyncordgpttrade.com
 *.velmoraxentharis.live
 *.velmordaqio.shop
-*.velmorino.pro
 *.velmorino-ai.com
 *.velmorino-it.pro
 *.velnariq.shop
@@ -15142,7 +14997,6 @@
 *.velnori-ai.com
 *.velnoriaz.com
 *.velnoxio.com
-*.velobetpokies.online
 *.velobplix.site
 *.veloce-digitovia-ai.com
 *.veloce-finvexo-app.com
@@ -15205,12 +15059,11 @@
 *.veloryxnexorin-system.com
 *.velotrade.pro
 *.velotrivanpro.com
-*.velouria.store
 *.velovista.site
 *.veloxa-eye.site
-*.veloxalerox.live
 *.veloxapk.store
 *.veloxeluzzox-it.pro
+*.veloxezianoz.net
 *.veloxezianoz-it.org
 *.veloxezuelox.pro
 *.veloxstoreofficial.com
@@ -15407,12 +15260,14 @@
 *.ventrimai.net
 *.ventrimtrade.com
 *.ventrizefinance.com
+*.ventrobbed.casa
 *.ventroviabexia.net
 *.ventroviabexia-ai.shop
 *.ventroviabexiaai.live
 *.ventsomeplace.com
 *.venturead.com
 *.venturepl.com
+*.venturesir.com
 *.venturewigbeast.com
 *.venturexchange.hr
 *.venturgate-solution.com
@@ -15479,7 +15334,6 @@
 *.verdant-kapitholt.net
 *.verdant-wertstone.live
 *.verdantfondura.cyou
-*.verdantkapithal.store
 *.verdantkapitstead.net
 *.verdantkapitstead.pro
 *.verdantwertstonefakeimplied.com
@@ -15525,7 +15379,6 @@
 *.veribookly.com
 *.vericord.xyz
 *.veridantcoren320.com
-*.veridien.shop
 *.veridien-apps.com
 *.verif-bot.xyz
 *.verif-netflix.fr
@@ -15561,11 +15414,13 @@
 *.verify-bot.com
 *.verify-center.com
 *.verify-dyno.gg
+*.verify-hub.com
 *.verify-live.com
 *.verify-mee6.xyz
 *.verify-node.cc
 *.verify-office-outlook.com
 *.verify-portal.com
+*.verify-unlock.cc
 *.verify16721.com
 *.verifybadge-facebook.com
 *.verifybot24.click
@@ -15611,7 +15466,6 @@
 *.verlantho.online
 *.verlinggroup.com
 *.verloliq.eu
-*.vermeeratie.shop
 *.vermeilinveroire.digital
 *.vermeilinveroire.live
 *.vermeilinveroire.net
@@ -15620,7 +15474,6 @@
 *.vermeilrandange.net
 *.vermeilrandange-ai.com
 *.vermeilrandangeia.shop
-*.vermeilrentivo.digital
 *.vermeilrentoire.net
 *.vermilion-boots.shop
 *.vermilion-dress.shop
@@ -15813,7 +15666,9 @@
 *.vestmoldtransgaz.com
 *.vestmoldtransgazinvestment.shop
 *.vesto-fx.live
+*.vestodigital-platform.com
 *.vestodigitalplatform.net
+*.vestodigitalplatform.online
 *.vestomartexapp.com
 *.vestonicsplatform.com
 *.vestordextrade.com
@@ -15825,6 +15680,7 @@
 *.vestrodetrade.com
 *.vesuvinaqueity.top
 *.vetapotheke-shop.de
+*.vetbanking.xyz
 *.vetbvc.ru
 *.vetcompare.com
 *.vetdelivery.uk
@@ -15881,7 +15737,6 @@
 *.vexpuno.vip
 *.vexqalnoriz.digital
 *.vexqomarino.shop
-*.vexquant.shop
 *.vexrt.com
 *.vextorcpran2.com
 *.vextrao.net
@@ -15917,7 +15772,6 @@
 *.vfzxzmvr.shop
 *.vgbfurkmbjw.org
 *.vgcloseout.com
-*.vgextrade.com
 *.vgfuewms.shop
 *.vgmtx.com
 *.vgo-live.bar
@@ -15957,11 +15811,14 @@
 *.viajesbaratosmexico.com
 *.viandedisagio.cyou
 *.viapo.it
+*.vias3d.com
 *.viasat.one
+*.viasolicitud.click
 *.vib-bank.com
 *.vibe--coding.icu
 *.vibe-dating.ru
 *.vibe-to-live.app
+*.vibeailab.academy
 *.vibeart.pl
 *.vibebytesun.site
 *.vibecraftersvip.com
@@ -16003,7 +15860,6 @@
 *.victoria-executive.live
 *.victoriaexecutive.net
 *.victoriaexecutive.org
-*.victoriaexecutive.pro
 *.victoriawagerledger.com
 *.victoriousgamingentertainment.net
 *.victorregenerativemedicinecenters.com
@@ -16013,6 +15869,7 @@
 *.victorymatrix-gpt.org
 *.victorymatrixgpt-soft.com
 *.victorymatrixgpt-tech.com
+*.victorymatrixgptapp.net
 *.victorymatrixgptplatform.com
 *.victorymatrixgpttech.com
 *.victorypilots.com
@@ -16141,6 +15998,7 @@
 *.vifcapitoire-nl.live
 *.vifrendekane.net
 *.vifrendekane.org
+*.vifrendekane.win
 *.vigamtransport.com
 *.vigeurvaltrix.com
 *.vigeurvaltrix.shop
@@ -16174,14 +16032,12 @@
 *.viking-luck.app
 *.viking-outlet.at
 *.viking-solutions.com
-*.vikingi-smotret-online-lordfilm.ru
 *.vikingluck-online.de
 *.vikingsale.store
 *.viktoria-center.ru
 *.vikup-auto-siberia.ru
 *.vilaoffice.shop
 *.vilbor.de
-*.vildkapitek.store
 *.vilirperga.online
 *.vilkasnaudektas.net
 *.villa-amar.de
@@ -16255,7 +16111,6 @@
 *.vinfirmlaw.site
 *.vingeneral.com
 *.vingino-nl.top
-*.vingroupinvest.com
 *.viniciuz.com
 *.viniftoxod.casa
 *.vinihouse.com
@@ -16305,14 +16160,12 @@
 *.vinted-order-06545191.com
 *.vinted-order1872.com
 *.vinted-order453.com
-*.vinted-order460.com
 *.vinted-order506.com
 *.vinted-order692.com
 *.vinted-sale-238409751.com
 *.vinted-sale-2384097512.com
 *.vinted-sale1545.com
 *.vinted-sale337.com
-*.vinted-sale6867.com
 *.vinted-sale773.com
 *.vinted-sale8192.com
 *.vinted-sale82374298.com
@@ -16364,7 +16217,6 @@
 *.vipersonclouds.com
 *.vipertechnologies.online
 *.vipeth.cc
-*.viphostindustries.info
 *.vipiko.digital
 *.vipindicators.net
 *.vipishop.com
@@ -16386,7 +16238,6 @@
 *.vipticketgiveaway.com
 *.viptracking.xyz
 *.vipymoo.com
-*.vipzgg01.top
 *.virabrainos.site
 *.viraeye.site
 *.viragi.us
@@ -16490,7 +16341,6 @@
 *.virtualdips.xyz
 *.virtualdisk.xyz
 *.virtualdives.xyz
-*.virtualentry.ru
 *.virtualeventgate.ru
 *.virtualeventscenter.net
 *.virtualgift-online.com
@@ -16550,9 +16400,9 @@
 *.vision-tech.org
 *.vision-velo.com
 *.visionaiapp.net
+*.visionary-ai-office.com
 *.visionaryfocuswire.com
 *.visionaryfuturedev.buzz
-*.visionaryinsightsdaily.com
 *.visionaryworldnews.com
 *.visionauto-solution.com
 *.visioncenterstore.com
@@ -16603,6 +16453,7 @@
 *.vistakapitmere.net
 *.vistarprint.com
 *.vistarusticcenter.bond
+*.vistasdechiloe.cl
 *.vistatec.co
 *.vistayard.rest
 *.visterobooking.xyz
@@ -16691,7 +16542,6 @@
 *.vivahoyflash.site
 *.vivaiaschuhesale.de
 *.vivanarcha.store
-*.vivanellionsystem.digital
 *.vivano-warszawa.com
 *.vivantic.co
 *.vivarium-live.com
@@ -16717,8 +16567,7 @@
 *.vividcode.digital
 *.vividguide.rest
 *.vividmeritavance.digital
-*.vivido-cuotancia.org
-*.vivido-fianzadura.live
+*.vivido-fianzadura.com
 *.vividofianzadura.shop
 *.vividomedravanza.net
 *.vividorendaria.net
@@ -16780,7 +16629,6 @@
 *.vkabutik.pl
 *.vkaszkwyibcwl.site
 *.vkbejrfom.com
-*.vkfbank.click
 *.vkirtioitr.site
 *.vkjmb1gqv2gj595i8snm.top
 *.vkladera.pro
@@ -16892,6 +16740,7 @@
 *.vnoskaduren-ie.com
 *.vnoskudrentrx.digital
 *.vnoskudrentrx-ai-ie.com
+*.vnrjwpe.top
 *.vnsextop1.com
 *.vnshop.today
 *.vnsshoppe.com
@@ -16924,7 +16773,6 @@
 *.vodabur.by
 *.vodacom-ai.pro
 *.vodafone.spot
-*.vodafone-l.ink
 *.vodafone-ono.com
 *.vodandtoys.com
 *.vodaodessa.com
@@ -16982,6 +16830,7 @@
 *.voigtklimaanlage.com
 *.voila.love
 *.voile-fondect-ai.live
+*.voile-rendencia.online
 *.voileavancoir.click
 *.voileavancoir.live
 *.voilecapitange.net
@@ -17101,6 +16950,7 @@
 *.voluntarytreatment1stsk.com
 *.voluspashops.com
 *.volutetassel.shop
+*.voluumtrk.com
 *.volvax.de
 *.volvoecar.com
 *.volygagyitrade.com
@@ -17176,6 +17026,7 @@
 *.vorratswerk.shop
 *.vorsorge-karte.com
 *.vortalisero-es.net
+*.vortalisero-es.pro
 *.vortaliswert.pro
 *.vortax.app
 *.vortax.io
@@ -17361,8 +17212,7 @@
 *.vrentup.click
 *.vrexolu.com
 *.vrexolu.net
-*.vrfstne.bond
-*.vrfstnz.bond
+*.vrfgtsd.bond
 *.vrh-vexorsolution.com
 *.vrhoeas.com
 *.vrhonsmsuomi.com
@@ -17386,7 +17236,6 @@
 *.vrijvermoganova.com
 *.vrivon.com
 *.vrjgnoaj.shop
-*.vrnestz.bond
 *.vrochonfal.online
 *.vrolkamved.tech
 *.vrolkamvedai.com
@@ -17545,8 +17394,8 @@
 *.vulturefanale.top
 *.vulzeauia.net
 *.vumerii.com
+*.vumeto.live
 *.vumon-visionpro.com
-*.vumoo.gd
 *.vunehe.top
 *.vuokex.com
 *.vuptarazma.in
@@ -17729,7 +17578,6 @@
 *.waardinatie.com
 *.waardinatie.net
 *.waardum-goudlo.net
-*.waardumgoudlo.live
 *.waba-whatsapp.com
 *.wabi88.com
 *.wabifurniture.shop
@@ -17848,6 +17696,7 @@
 *.wallapopcapital.net
 *.wallartmuseum.com
 *.wallet.gifts
+*.wallet-configuration.com
 *.wallet-live.com
 *.wallet-live-ledger.com
 *.wallet-meta.app
@@ -17876,10 +17725,12 @@
 *.wallstreeteras.com
 *.walltome.com
 *.wallymac.com
+*.walmartbestmy.com
 *.walmartd.com
 *.walmartdfyne.com
 *.walmersley.net
 *.walmgrt.com
+*.walndutnest.shop
 *.walnut-cummerbund.shop
 *.walnutbengjchlet.shop
 *.walnutegndtable.shop
@@ -18077,8 +17928,6 @@
 *.wasserfailinvestra.digital
 *.wasserfall-investtra.com
 *.wasserfall-investtra.info
-*.wasserfall-investtra.org
-*.wasserfallinvestra.com
 *.wasserfallinvestra.digital
 *.wasserfallinvesttra.click
 *.wasserfallinvesttra.org
@@ -18155,7 +18004,6 @@
 *.watermarkcamera.com
 *.waterperry.net
 *.waterpik-polska.com
-*.waterpurification.online
 *.watershedprowatcher.com
 *.waterston.net
 *.waterten.com
@@ -18197,7 +18045,6 @@
 *.waveclearaisoft.com
 *.waveclearaisoftware.com
 *.waveclearaitrade.com
-*.wavecorebase.site
 *.wavecraft-ai.com
 *.wavedex.site
 *.waveeon.site
@@ -18231,7 +18078,6 @@
 *.waxify.de
 *.waxmexico.xyz
 *.waxmk.com
-*.waxpn.com
 *.waxseal-office.com
 *.way.center
 *.way-to-ai.com
@@ -18247,9 +18093,10 @@
 *.waygocatal.casa
 *.waymark-equitio.pro
 *.waymarkequitio.cloud
+*.waymarkequitio.net
+*.waymarkequitio.vip
 *.waynecointradepro.com
 *.wayofwade.at
-*.wayofwadediscount.com
 *.wayofwademex.shop
 *.waystrkeprosh.com
 *.waytown.net
@@ -18303,10 +18150,8 @@
 *.we88affsongbac.com
 *.weacux.com
 *.wealqjrise-brdyci.xyz
-*.wealth-bridgegpt.click
 *.wealth-phantom.com
 *.wealth-phantom-engine.com
-*.wealth-sprint-hub-app.com
 *.wealthamenzee.digital
 *.wealthanceai.cfd
 *.wealthanceai.com
@@ -18382,14 +18227,9 @@
 *.web---whatsapp.com
 *.web--whatsbbpp.top
 *.web-biying-qq.cn
-*.web-branch-whatsapp.com
-*.web-buffer-whatsapp.com
 *.web-business-ma-st.com
-*.web-commit-whatsapp.com
 *.web-de-vr.com
-*.web-dev-ops-whatsapp.com
 *.web-dingjiantiyu-iqiyi.cn
-*.web-docker-whatsapp.com
 *.web-fengxing-sohu.cn
 *.web-haixingsports-iqiyi.cn
 *.web-hosts.io
@@ -18402,6 +18242,7 @@
 *.web-metamask.to
 *.web-mingfa-huya.cn
 *.web-mixer.io
+*.web-ni-whatsapp.com
 *.web-node-whatsapp.com
 *.web-online.pl
 *.web-page.co
@@ -18415,11 +18256,9 @@
 *.web-sandbox-whatsapp.com
 *.web-scraping.xyz
 *.web-search-whatsapp.com
-*.web-secure-whatsapp.com
 *.web-teaching.top
 *.web-telegram.net
 *.web-telegram.ru
-*.web-thread-whatsapp.com
 *.web-trader.live
 *.web-uc-whatsapp.com
 *.web-url.net
@@ -18457,6 +18296,7 @@
 *.webcamgoddesses.com
 *.webcamoid.com
 *.webcanadastore.com
+*.webcloud-amazon.com
 *.webcodez.com
 *.webcompiler-whatsapp.com
 *.webcraftgallery.com
@@ -18655,7 +18495,6 @@
 *.weggaintra.cyou
 *.weggaintra.pro
 *.weggaintrasolution.com
-*.wegielpellet.pl
 *.wegoeuro.com
 *.wegrowcoaching.com
 *.wehavestandards.com
@@ -18774,7 +18613,6 @@
 *.welkruvozanai-nl.live
 *.welkruvozanai-pl.live
 *.welkruvozanengine.com
-*.welkruvozanpl.com
 *.welkruvozanplatform.com
 *.welkruvozantrade.com
 *.welkzorki.net
@@ -18951,6 +18789,7 @@
 *.weryfikuj-2377.today
 *.weryfikuj-92381.cards
 *.weryzolt.com
+*.wesahetits.com
 *.wesbentechnologies.com
 *.weserhopors.com
 *.weserstore.de
@@ -18982,7 +18821,6 @@
 *.westernhud.com
 *.westernunilon.com
 *.westerrafinancialgroup.com
-*.westfieldfrance.fr
 *.westfieldplatform.shop
 *.westflethpassage.shop
 *.westform.net
@@ -18991,7 +18829,6 @@
 *.westgatedexlinkaisolution.digital
 *.westholme-ai.com
 *.westhoryn.uk
-*.westnorths.cn
 *.weston-finlore.net
 *.westonfinlore.shop
 *.westprimemarket.net
@@ -19066,6 +18903,7 @@
 *.whataplus.net
 *.whatapp-cn.com
 *.whatav.com
+*.whateep.sbs
 *.whateverreconstructindebted.com
 *.whatgresspol.pro
 *.whatismybroswer.com
@@ -19090,6 +18928,7 @@
 *.whatsapp-base.com
 *.whatsapp-bee.com
 *.whatsapp-bloom.com
+*.whatsapp-bnd.com
 *.whatsapp-byte.com
 *.whatsapp-call-whatsapp.com
 *.whatsapp-chat-whatsapp.com
@@ -19102,7 +18941,10 @@
 *.whatsapp-deck.com
 *.whatsapp-desk.com
 *.whatsapp-dev.com
+*.whatsapp-device-whatsapp.com
 *.whatsapp-direct-whatsapp.com
+*.whatsapp-document-whatsapp.com
+*.whatsapp-download-whatsapp.com
 *.whatsapp-downloadapk.com
 *.whatsapp-drive.com
 *.whatsapp-dsb.com
@@ -19139,11 +18981,9 @@
 *.whatsapp-lite.com
 *.whatsapp-live.com
 *.whatsapp-livechat.com
-*.whatsapp-login-web.com
 *.whatsapp-login-whatsapp.com
 *.whatsapp-loop.com
 *.whatsapp-max.com
-*.whatsapp-mdd.top
 *.whatsapp-meet.com
 *.whatsapp-meeting.com
 *.whatsapp-mesh.com
@@ -19171,7 +19011,6 @@
 *.whatsapp-point.com
 *.whatsapp-port.com
 *.whatsapp-portal-whatsapp.com
-*.whatsapp-profile-status.online
 *.whatsapp-pub.com
 *.whatsapp-pulse.com
 *.whatsapp-quick.com
@@ -19184,17 +19023,20 @@
 *.whatsapp-spark.com
 *.whatsapp-spot.com
 *.whatsapp-status-whatsapp.com
+*.whatsapp-support-whatsapp-whatsapp.com
 *.whatsapp-sync-whatsapp.com
 *.whatsapp-tech.com
 *.whatsapp-tel.com
 *.whatsapp-tide.com
+*.whatsapp-tips-whatsapp-whatsapp.com
 *.whatsapp-tool.com
 *.whatsapp-txt.com
+*.whatsapp-ugc.com
 *.whatsapp-up.com
+*.whatsapp-update-whatsapp.com
 *.whatsapp-vibe.com
 *.whatsapp-vtc.com
 *.whatsapp-wave.com
-*.whatsapp-web-login.com
 *.whatsapp-web-whatsapp.com
 *.whatsapp-webonline.com
 *.whatsapp-wiz.com
@@ -19233,6 +19075,7 @@
 *.wheelchairbewilderedwaver.com
 *.wheelchairmoments.com
 *.wheelember.vip
+*.whelkbucas.casa
 *.whenperceptivechangeless.com
 *.wherdiapospir.com
 *.wheretonest.net
@@ -19291,7 +19134,6 @@
 *.whitelllshop.icu
 *.whitemagic.jp
 *.whitenoise554popular.com
-*.whitepinecl.com
 *.whitepinesinn.com
 *.whiteroad.io
 *.whiterock-inmuebles.com
@@ -19315,12 +19157,10 @@
 *.wholeindex.com
 *.wholemeltextractshq.com
 *.wholesalebaseballnets.com
-*.wholesaleonline1.com
 *.wholesalerandy.com
 *.wholestorenaturalfoods.com
 *.whookroo.com
 *.whooppolska.pl
-*.whoppayment.fr
 *.whore4you.net
 *.whoweart.org
 *.whows-whatsapp.com
@@ -19355,7 +19195,6 @@
 *.wickedspot.org
 *.wickeneugk.casa
 *.wickfen.online
-*.wickholt.com
 *.wicks-bot.site
 *.wicmed.com
 *.wicreset.online
@@ -19429,7 +19268,6 @@
 *.wikibooking.xyz
 *.wikicram.com
 *.wikidelivery.xyz
-*.wikimod.org
 *.wikindex.com
 *.wikipedia.ca
 *.wikipedia-lab.org
@@ -19455,7 +19293,6 @@
 *.wildemoor.info
 *.wildestgraciousunpack.com
 *.wildestmagazine.com
-*.wildfreedome.com
 *.wildharborunion.info
 *.wildice.ru
 *.wildlingschuh.com
@@ -19479,7 +19316,6 @@
 *.wildstoneguild.digital
 *.wildsultancasino12.fr
 *.wilhelmfoodshop.com
-*.wilkens-wohnstudio.de
 *.wilkesarahwelpen.de
 *.wilkkapitowin.store
 *.will-test.site
@@ -19487,6 +19323,7 @@
 *.willbets.fr
 *.willcall.me
 *.william-barclay.com
+*.williamascabilloni.shop
 *.williamhomespace.com
 *.williamsburggarment.live
 *.williamsfacilitysolutions-yahoo.com
@@ -19526,12 +19363,12 @@
 *.win32diskimager.org
 *.win365.bet
 *.win456.games
+*.winal.site
 *.winantivirus.com
 *.winarkamaps.com
 *.winbayonline.fr
 *.winbeatzcasino1.fr
 *.winbeeast.com
-*.winbitbrowser.com
 *.winboost.casino
 *.winboostplay.com
 *.wincas.net
@@ -19554,8 +19391,8 @@
 *.window-updates-service.com
 *.windowallclean.com
 *.windowkernel.com
-*.windownsnotification.net
 *.windowplant.com
+*.windowreplacementprogramnow32.cyou
 *.windows.day
 *.windows-display-service.com
 *.windows-kernel.in
@@ -19632,11 +19469,7 @@
 *.winneroffice.xyz
 *.winnerslive.at
 *.winnerz-casino-online.de
-*.winning1.fr
-*.winningz-casinos.fr
 *.winobin.com
-*.winolot-fr.fr
-*.winolot1.fr
 *.winonascards.com
 *.winoptimize.cn
 *.winouifrcasino12.fr
@@ -19683,7 +19516,6 @@
 *.wintreckfree.xyz
 *.wintru.bet
 *.winturbojack.org
-*.winupdate.ink
 *.winupdate.live
 *.winutil.app
 *.winx96.com
@@ -19691,7 +19523,6 @@
 *.winxcent.com
 *.winybk.com
 *.winyourway.vip
-*.winz1.fr
 *.winzipregistryoptimizer.com
 *.winzix.com
 *.winzoappp.cam
@@ -19702,6 +19533,7 @@
 *.wipertorvlp.com
 *.wipica-zibicu.info
 *.wiranilaiwan.net
+*.wire-whatsapp-box.com
 *.wirebooking.xyz
 *.wired-warex-tech.com
 *.wiredailyflash.site
@@ -19905,6 +19737,7 @@
 *.wobasolar-energie.com
 *.wobeg.com
 *.wobimaxa.net
+*.wobimaxa.org
 *.wociyu.com
 *.wocjbj.shop
 *.woclck.com
@@ -19981,6 +19814,7 @@
 *.wolyjuy.pro
 *.woman-orgasm.ru
 *.womanaaa.com
+*.women-dating.xyz
 *.womenhao.com
 *.womenidol.com
 *.womenroundthecorner.com
@@ -20033,7 +19867,6 @@
 *.woozyvanity.co
 *.wopalloes.com
 *.wopeak.info
-*.woplek-office.com
 *.woptaravex.company
 *.woptaravex.digital
 *.woptaravex.live
@@ -20055,6 +19888,7 @@
 *.wordpress-folder-gallery.com
 *.wordpress-guru.de
 *.wordpress-hakukoneoptimointi.fi
+*.wordpress-host.com
 *.wordpress-karbantartas.hu
 *.wordpress-master.ch
 *.wordpress-plugin-entwickler.de
@@ -20072,6 +19906,8 @@
 *.wordpress-webmaster.ch
 *.wordtracking.xyz
 *.wordwithfriendscheat.net
+*.woremix.icu
+*.worewin.com
 *.worexua.pro
 *.work.gd
 *.work.tours
@@ -20099,7 +19935,6 @@
 *.workhomeoffice.de
 *.workhomepro.org
 *.working-facebook.com
-*.working-man-lordfilm.top
 *.workingastonishedinfractructure.com
 *.workingpool-el.com
 *.worklighten.info
@@ -20107,6 +19942,7 @@
 *.workmanprowessinduce.com
 *.workmora.shop
 *.worknestd.info
+*.workneste.com
 *.worknestika.pro
 *.workoff.org
 *.workoffice.pro
@@ -20125,7 +19961,6 @@
 *.workshopcomingmod.com
 *.workshopcomingskin.com
 *.workshopcommonskin.com
-*.workshopcommunitydesignvoting.com
 *.workshopcommunitydevmods.com
 *.workshopcommunityreviews.com
 *.workshopcommunitys.com
@@ -20153,7 +19988,6 @@
 *.workshopscommunitydev.com
 *.workshopsearch.com
 *.workshopskinreleased.com
-*.workshopskinsubscribe.com
 *.workshopstyle.com
 *.workshopsubscribe.com
 *.workshopsubscribedesign.com
@@ -20195,7 +20029,6 @@
 *.worlddetour.com
 *.worldevci.info
 *.worldflowen.info
-*.worldfocusjournal.com
 *.worldfrontierdispatch.com
 *.worldfxpro.com
 *.worldheadlineobserver.com
@@ -20224,9 +20057,9 @@
 *.worldtechinsight.com
 *.worldtradeoption.com
 *.worldtraffic.trade
+*.worldtvgrid.com
 *.worldwatch-live.com
 *.worldwide012mental.com
-*.worldwideinsightsreport.com
 *.worldwidelogisticsdelivery.app
 *.worldwideonlineshop.de
 *.worldwild.digital
@@ -20243,7 +20076,6 @@
 *.worthconesquadron.com
 *.worthenwealth.store
 *.worthhummer.net
-*.worthimant.live
 *.worthimant-ai.com
 *.worththesqueeze.com
 *.worthyboxersympathy.com
@@ -20278,7 +20110,6 @@
 *.woyuosn.com
 *.wp.services
 *.wp-booking-plugins.com
-*.wp-track-au.com
 *.wp1.sh
 *.wp3.xyz
 *.wpad.casa
@@ -20304,7 +20135,6 @@
 *.wpplfox.online
 *.wps-apple.com
 *.wps-cn.com
-*.wps-kpi.com
 *.wps-office-appweblify.app
 *.wps-online.cn
 *.wps-register.com
@@ -20417,7 +20247,6 @@
 *.wspolnakoncepcjajutra.site
 *.wspolnakoncepcjajutrad.site
 *.wspolnaperspektywajutra.site
-*.wspolpracujemy-info.pl
 *.wsstore.cc
 *.wstzxvr.bond
 *.wswsnews.net
@@ -20520,7 +20349,6 @@
 *.www---roblox.com
 *.www--roblox.co
 *.www-211866.com
-*.www-app-whatsapp.com
 *.www-apple-com.click
 *.www-autoroutes-vinci.com
 *.www-booking.click
@@ -20529,11 +20357,9 @@
 *.www-featherwallet.com
 *.www-gemini.com
 *.www-google-vipp.com
-*.www-gov-aktuaalnosci.com
 *.www-icloud.com
 *.www-ledger-com-app.info
 *.www-logowanie-epap-gov-com.com
-*.www-logowanie-epuap-gov-com.com
 *.www-mechonics.top
 *.www-mobywatel-gov.com
 *.www-oblox.com
@@ -20550,9 +20376,8 @@
 *.www-steamcommunity.com
 *.www-support-live.us
 *.www-telegram.org
-*.www-telegram.xyz
 *.www-trezorsuite.com
-*.www-web5-whatsapp.com
+*.www-uspstracking.com
 *.www-wps-cn.com
 *.www1.biz
 *.www100office.ru
@@ -20581,7 +20406,6 @@
 *.wx9y.com
 *.wxhkdcxdhjv.biz
 *.wxhxk.com
-*.wxlcsy.com
 *.wxpedia.fr
 *.wxqdcakvuv.com
 *.wxww.com
@@ -20913,6 +20737,7 @@
 *.x4996.com
 *.x4997.com
 *.x4998.com
+*.x4betau.net
 *.x5bet-live.com
 *.x5market.ru
 *.x6007.com
@@ -20984,6 +20809,7 @@
 *.xandovela.com
 *.xandrevulio.shop
 *.xandulverio.shop
+*.xandurevo.shop
 *.xanica.digital
 *.xaninuvozalu.com
 *.xanium.io
@@ -21025,7 +20851,6 @@
 *.xavistagpt.click
 *.xavistagpt.org
 *.xavistagpttrade.com
-*.xavonixtrader1-4.com
 *.xavro.shop
 *.xavronelqistara-uk.com
 *.xaxcybz.com
@@ -21057,7 +20882,6 @@
 *.xccjj.biz
 *.xcdtszsdpafzx.online
 *.xcelerate-booking.com
-*.xcellservices.com
 *.xchangecasino.com
 *.xclubmy.com
 *.xcnmewr3.click
@@ -21254,7 +21078,6 @@
 *.xhbhbcqk.shop
 *.xhbqczl.com
 *.xheai.cc
-*.xhku.top
 *.xhnlvjlu.shop
 *.xhpygriykcgib.site
 *.xhvfteujanefb.website
@@ -21318,7 +21141,9 @@
 *.xifemoluvozetuleta.life
 *.xifisao.pro
 *.xigua.bet
+*.xijia-live-douyu.com
 *.xijia-live-huya.com
+*.xijia-live-ppsport.com
 *.xijia-live-sohu.com
 *.xikarao.com
 *.xilaige.com
@@ -21414,6 +21239,7 @@
 *.xlfhhhm.biz
 *.xlifebase.com
 *.xllpvl8trk.com
+*.xlmbanking.xyz
 *.xlssq.com
 *.xlumina.at
 *.xlumina.de
@@ -21491,7 +21317,6 @@
 *.xn--80ahdheogk5l.xn--p1ai
 *.xn--80aj4acdg.xn--p1ai
 *.xn--90agcnn.shop
-*.xn--accediallatuaidentitspid-f8b.beer
 *.xn--aloyogamnchen-3ob.de
 *.xn--axelarigatokbenhavn-67b.com
 *.xn--b1a1ade.xn--p1acf
@@ -21549,7 +21374,6 @@
 *.xn--norronatrkiye-3ob.com
 *.xn--o3cfd3av3mqarx7a.com
 *.xn--o80bl8j2zj9lh8jgg9es3g.com
-*.xn--ok0bt4glsf2pe.shop
 *.xn--on3b15m2lco2u.com
 *.xn--ooe-8tbc2c.com
 *.xn--os-g7s.com
@@ -21568,12 +21392,9 @@
 *.xn--sm-eka.at
 *.xn--spedition-gssling-9zb.info
 *.xn--speeddating-mnchen-y6b.de
-*.xn--sqr462i.icu
-*.xn--telegram-0u0mn07b2k7mpca.lol
 *.xn--twitter-gt4f1a28codb2993hvu7a.com
 *.xn--vejazrich-u9a.com
 *.xn--vhqzokjq3j4a4hq3cu73dhl3ar0cdt7ag6gwy5cxsot6k.top
-*.xn--vsqs7bm15dcnet50b.top
 *.xn--xpq951asa5921dhle.shop
 *.xn--yetherwallet-634f.com
 *.xn--yfru8m.com
@@ -21581,7 +21402,6 @@
 *.xn--z9j635l1gs.jp
 *.xn--z9jzga6u1506a.jp
 *.xn-9dbq2a.com
-*.xnchsyd.co
 *.xneurdata.site
 *.xnfgmysh.shop
 *.xnhmhtksxrafnvrdh.com
@@ -21609,6 +21429,7 @@
 *.xo-delivery.com
 *.xo-trier.de
 *.xo28pclotovi.com
+*.xoanonpacking.com
 *.xoblox.com
 *.xodajoy.com
 *.xodkoc.com
@@ -21625,14 +21446,12 @@
 *.xoilac-live.art
 *.xoilac-live.baby
 *.xoilac-live.bid
-*.xoilac-live.blog
 *.xoilac-live.bond
 *.xoilac-live.cheap
 *.xoilac-live.design
 *.xoilac-live.fun
 *.xoilac-live.homes
 *.xoilac-live.info
-*.xoilac-live.life
 *.xoilac-live.lol
 *.xoilac-live.network
 *.xoilac-live.one
@@ -21655,6 +21474,7 @@
 *.xoilac12.co
 *.xoilac12.vc
 *.xoilac247.co
+*.xoilac35.com
 *.xoilac365.website
 *.xoilac365tv.one
 *.xoilac365xa.cc
@@ -21677,7 +21497,6 @@
 *.xoilac7-tv.co
 *.xoilac7-tvab.cc
 *.xoilac7-tvoa.cc
-*.xoilac789.vip
 *.xoilac7bb.cc
 *.xoilac7net.net
 *.xoilac86.asia
@@ -21690,10 +21509,8 @@
 *.xoilac86tv.org
 *.xoilac86xc.cc
 *.xoilac86xd.cc
-*.xoilac86xe.cc
 *.xoilac86xf.co
 *.xoilac86xk.cc
-*.xoilac86xk.co
 *.xoilac86xn.cc
 *.xoilac86xs.cc
 *.xoilacbdc.cc
@@ -21732,6 +21549,7 @@
 *.xoilacsn.cc
 *.xoilactv-live.art
 *.xoilactv-live.lat
+*.xoilactv-live.live
 *.xoilactv-live.lol
 *.xoilactv-live.online
 *.xoilactv-live.space
@@ -21745,7 +21563,6 @@
 *.xoilactvttbdg.tv
 *.xoilactvvs.cc
 *.xoilactvxo.cc
-*.xoilactvxoa.cc
 *.xoilactvzqd.com
 *.xoilactzzc.com
 *.xoilactzzd.com
@@ -21861,7 +21678,6 @@
 *.xoslotz.agency
 *.xoso360.com
 *.xoso66.com
-*.xoso66-live.com
 *.xoso660888.com
 *.xosomomo.co
 *.xovavenilixo.com
@@ -21883,6 +21699,7 @@
 *.xperyeon.site
 *.xpety.com
 *.xphpjdqs.shop
+*.xpjtep.top
 *.xpmarkets.com
 *.xpmgokvhhjoty.site
 *.xportfreight.com
@@ -21913,6 +21730,7 @@
 *.xrpanchoratom-bot-ie.com
 *.xrplatform.live
 *.xrplatformtrade.com
+*.xrpoffice.xyz
 *.xrtdw.net
 *.xrty.org
 *.xrunpelyx.live
@@ -21932,7 +21750,6 @@
 *.xsdcmnet.com
 *.xsharenode.com
 *.xshopcloud.com
-*.xsnzpultrnhpu.space
 *.xsph.ru
 *.xsphexdrive.site
 *.xspiegel.de
@@ -22011,9 +21828,11 @@
 *.xtritranlevel.site
 *.xtritrend.site
 *.xtroglobal.com
+*.xtrznst.bond
 *.xttuan.com
 *.xtube.to
 *.xtwocldd.top
+*.xtzbanking.xyz
 *.xuancailvyou.com
 *.xucylue.world
 *.xuehouqi.com
@@ -22099,7 +21918,6 @@
 *.xxvl.org
 *.xxx-live-chat.live
 *.xxx24chat.com
-*.xxx888porn.com
 *.xxxadultphoto.com
 *.xxxflirting.com
 *.xxxhamster.me
@@ -22115,7 +21933,6 @@
 *.xxxvideospornos.org
 *.xxxviet.io
 *.xxxvijmp.com
-*.xxxxlutz.shop
 *.xxxzone1397.click
 *.xxxzone1437.click
 *.xxxzone1489.click
@@ -22171,7 +21988,6 @@
 *.xylowrapvia.site
 *.xylvax-prime.live
 *.xylvax-prime.net
-*.xylvax-prime.online
 *.xylvaxprime.shop
 *.xymalaowu.com
 *.xynavero.net
@@ -22268,7 +22084,6 @@
 *.yalla-live.pics
 *.yalla-live.tn
 *.yalla-live.yachts
-*.yalla-live.zip
 *.yalla-live-football.com
 *.yalla-live-kora-tv.live
 *.yalla-shoot-live.cv
@@ -22323,6 +22138,8 @@
 *.yandex-plus.promo
 *.yandex-plus.space
 *.yandex-repetitor.ru
+*.yandex-sms.info
+*.yandex-sms.pro
 *.yandex-subscr.info
 *.yandex-tel.tech
 *.yandex-telemetry.online
@@ -22405,7 +22222,7 @@
 *.yazts2940637fafa.com
 *.ybdfinds.com
 *.yblhpacking.com
-*.ybooking.app
+*.ybzazyjbqgvsu.site
 *.ycab.org
 *.ycabzuutwyjqh.online
 *.ycare.de
@@ -22416,6 +22233,7 @@
 *.ycerac.com
 *.ychsq.icu
 *.ycowooffice.xyz
+*.ycraft.icu
 *.yctcchem.com
 *.yctdtntrybmtw.site
 *.yctv-live-qq.com
@@ -22478,8 +22296,8 @@
 *.yepbit5.com
 *.yepbit6.com
 *.yeqbx.top
+*.yerjh.shop
 *.yervamixo.shop
-*.yes-pharm.com
 *.yes-pills.com
 *.yes-whatsapp.com
 *.yes4biz.net
@@ -22517,6 +22335,7 @@
 *.yhdoxasdfrkswlapdsfty.com
 *.yhdshop.com
 *.yhnivjb.com
+*.yhoffice.shop
 *.yhqqc.biz
 *.yhsssy.uk
 *.yhtaefcjiocjikkocisc.com
@@ -22525,6 +22344,7 @@
 *.yibuyy.com
 *.yidaimeng.com
 *.yidiwu.click
+*.yielbo-ai.cfd
 *.yielbridgecraft.site
 *.yielcube89.site
 *.yieldario-ai.live
@@ -22539,7 +22359,6 @@
 *.yieldorancetech.pro
 *.yieldovex.net
 *.yieldovex.online
-*.yieldpulsenet.site
 *.yieldvertex.shop
 *.yieldvio.digital
 *.yielelix.site
@@ -22567,13 +22386,10 @@
 *.yingchao-live-huya.com
 *.yingchao-live-qq.com
 *.yingchao-live-sohu.com
-*.yinghua-l0108.cc
-*.yinghua-l0120.cc
 *.yinghua-news.cn
 *.yingyankantu.com
 *.yintuprint.com
 *.yinzmkt-sales.com
-*.yioane.shop
 *.yiqimai.info
 *.yiqixiuba.com
 *.yiquan-zywg.com
@@ -22582,13 +22398,11 @@
 *.yisogarom.com
 *.yiyang-solar.com
 *.yiyg.top
-*.yizgo.com
 *.yj-huayuan.com
 *.yjeija5121.biz
 *.yjfivvaueahxg.space
 *.yjl-office.com
 *.yjvpz.com
-*.yjznf.net
 *.ykm.de
 *.ykoutube.com
 *.yl029.com
@@ -22672,7 +22486,6 @@
 *.yonexdeutschland.de
 *.yonexfr.fr
 *.yonexpolska.com
-*.yonexs.at
 *.yonhelioliskor.com
 *.yonook.com
 *.yoo-live-cntv.com
@@ -22742,7 +22555,6 @@
 *.youhei-kogomori-office.com
 *.youintelligence.com
 *.youku.earth
-*.youku8-live.cn
 *.youkuhonor.com
 *.youkukestylus.com
 *.youkuvideo.net
@@ -22768,6 +22580,7 @@
 *.your-phone-keeper.com
 *.your-survey-services.com
 *.your-tales.ru
+*.youramz-listing-center.info
 *.youranokacounty.com
 *.yourarrivsteyin-34715860.com
 *.yourarrivsteyin-35792044.com
@@ -22825,6 +22638,7 @@
 *.yousee.com
 *.yousweeps.com
 *.youtb5st.top
+*.youthcoachtracking.app
 *.youthsprout.com
 *.youtradefx.com
 *.youtransfer.net
@@ -22834,10 +22648,10 @@
 *.youtube-classified.com
 *.youtube-copyright.info
 *.youtube-custom-progressbar.com
+*.youtube-dislike-api.com
 *.youtube-fast.ru
 *.youtube-filmek.eu
 *.youtube-free-in.com
-*.youtube-hypixel.net
 *.youtube-lens.party
 *.youtube-na-pristavke.org
 *.youtube-partner.pro
@@ -22852,7 +22666,6 @@
 *.youtube-sprint.com
 *.youtube-status.com
 *.youtube-tag-generator.com
-*.youtube-tops.ru
 *.youtube-transcript.io
 *.youtube-unblocker.com
 *.youtube-war.com
@@ -22952,7 +22765,6 @@
 *.yttrzmip.site
 *.ytvancedpro.com
 *.ytx360.com
-*.ytxfbj.com
 *.ytydf.com
 *.ytzihf.com
 *.yuandeauto.com
@@ -22971,96 +22783,6 @@
 *.yuceyatsal.digital
 *.yudnf.com
 *.yudrrrrerqovu.site
-*.yuese7323.cc
-*.yuese7324.cc
-*.yuese7325.cc
-*.yuese7326.cc
-*.yuese7327.cc
-*.yuese7328.cc
-*.yuese7329.cc
-*.yuese7340.cc
-*.yuese7341.cc
-*.yuese7342.cc
-*.yuese7343.cc
-*.yuese7345.cc
-*.yuese7346.cc
-*.yuese7347.cc
-*.yuese7348.cc
-*.yuese7349.cc
-*.yuese7350.cc
-*.yuese7351.cc
-*.yuese7352.cc
-*.yuese7353.cc
-*.yuese7354.cc
-*.yuese7356.cc
-*.yuese7357.cc
-*.yuese7358.cc
-*.yuese7359.cc
-*.yuese7360.cc
-*.yuese7361.cc
-*.yuese7362.cc
-*.yuese7363.cc
-*.yuese7364.cc
-*.yuese7365.cc
-*.yuese7367.cc
-*.yuese7368.cc
-*.yuese7369.cc
-*.yuese7370.cc
-*.yuese7371.cc
-*.yuese7372.cc
-*.yuese7373.cc
-*.yuese7374.cc
-*.yuese7375.cc
-*.yuese7376.cc
-*.yuese7378.cc
-*.yuese7379.cc
-*.yuese7380.cc
-*.yuese7381.cc
-*.yuese7423.cc
-*.yuese7424.cc
-*.yuese7425.cc
-*.yuese7426.cc
-*.yuese7427.cc
-*.yuese7428.cc
-*.yuese7429.cc
-*.yuese7430.cc
-*.yuese7431.cc
-*.yuese7432.cc
-*.yuese7434.cc
-*.yuese7435.cc
-*.yuese7436.cc
-*.yuese7437.cc
-*.yuese7438.cc
-*.yuese7439.cc
-*.yuese7450.cc
-*.yuese7451.cc
-*.yuese7452.cc
-*.yuese7453.cc
-*.yuese7454.cc
-*.yuese7456.cc
-*.yuese7457.cc
-*.yuese7458.cc
-*.yuese7459.cc
-*.yuese7460.cc
-*.yuese7461.cc
-*.yuese7462.cc
-*.yuese7463.cc
-*.yuese7464.cc
-*.yuese7465.cc
-*.yuese7467.cc
-*.yuese7468.cc
-*.yuese7469.cc
-*.yuese7470.cc
-*.yuese7471.cc
-*.yuese7472.cc
-*.yuese7473.cc
-*.yuese7474.cc
-*.yuese7475.cc
-*.yuese7476.cc
-*.yuese7478.cc
-*.yuese7479.cc
-*.yuese7480.cc
-*.yuese7481.cc
 *.yugi.ir
 *.yuhangsuda.com
 *.yuheding.com
@@ -23105,7 +22827,7 @@
 *.yunray.ai
 *.yuntainversora.click
 *.yunus.guru
-*.yuoon12xvnoor.cyou
+*.yupangco.com
 *.yupmdcwkwb.top
 *.yupoo.site
 *.yupooclothing.com
@@ -23151,7 +22873,6 @@
 *.ywffr.biz
 *.ywgrow.com
 *.ywriearzqniwc.online
-*.ywsyws.cfd
 *.yww.uy
 *.ywww-roblox.com
 *.ywzmjn.com
@@ -23175,7 +22896,6 @@
 *.yyk.ink
 *.yylive19.com
 *.yywl1.com
-*.yyxhospital.com
 *.yyy16888.vip
 *.yyytts.com
 *.yyzhwl.com
@@ -23205,6 +22925,7 @@
 *.z-milosci.pl
 *.z-o-o.eu
 *.z-zilla-whatsapp-bot.online
+*.z-zoom.asia
 *.z1mowe-okazj394304.top
 *.z3d9.com
 *.z3vqalyx.net
@@ -23214,6 +22935,7 @@
 *.z8gaming.net
 *.za.com
 *.za-afrisynapse-ai.sbs
+*.za-lyganiusisai.com
 *.za-mzancexai.sbs
 *.za10groszy.pl
 *.za95.com
@@ -23262,13 +22984,11 @@
 *.zaffre-metope.shop
 *.zaffre-mullion.shop
 *.zaffre-pantofle.shop
-*.zaffre-pantoufle.shop
 *.zaffre-quoin.shop
 *.zaffre-spandrel.shop
 *.zaffre-voussoir.shop
 *.zafimedraje.shop
 *.zafiranza-wealth.top
-*.zafiranzawealth.digital
 *.zafiro-crest.com
 *.zafiro-crest.net
 *.zafirocrest.com
@@ -23311,6 +23031,7 @@
 *.zahvat.ru
 *.zaim-live.ru
 *.zaimoffice.ru
+*.zaiyuza.com
 *.zaiyuza.pro
 *.zajazduzenka.pl
 *.zajidka.shop
@@ -23379,7 +23100,6 @@
 *.zaldifin.net
 *.zaldurevixo.shop
 *.zalicave.blog
-*.zall-live.com
 *.zalmivodorevax.com
 *.zalmoxisneurotrade.com
 *.zalohacorebit.shop
@@ -23388,7 +23108,6 @@
 *.zaloweb.pro
 *.zaloweb.vn
 *.zalphin.click
-*.zalthorixquentum.shop
 *.zaltrionpro365-ai.com
 *.zaltyieldsecurities.com
 *.zaltyieldsecurities.digital
@@ -23421,8 +23140,6 @@
 *.zamistiumai.com
 *.zamolotkom.ru
 *.zamonte.net
-*.zamow-id985234.cfd
-*.zamowienie-id09421452.cfd
 *.zamowienie39218.cfd
 *.zamowposted28.shop
 *.zampelu.shop
@@ -23469,6 +23186,7 @@
 *.zappeautogu.casa
 *.zaprojektujiwybuduj.pl
 *.zaqelimorun.net
+*.zaqelimorunsystem.pro
 *.zaqmeritholvaxentrade.com
 *.zaqqstore.com
 *.zaqtkka.shop
@@ -23544,6 +23262,7 @@
 *.zaxodelvin.shop
 *.zayanbusinessinsider.shop
 *.zaylumen.click
+*.zazadelivery.shop
 *.zazerfiosuiripi.com
 *.zazynek.pl
 *.zb-live.xyz
@@ -23560,6 +23279,7 @@
 *.zbzgicdslmeoj.online
 *.zbzqgm.com
 *.zc-whatsapp.com
+*.zc3dw.xyz
 *.zcacbymusrtrr.space
 *.zcbooking.cn
 *.zccw.cc
@@ -23582,6 +23302,7 @@
 *.zdrtb.com
 *.ze-whatsapp.com
 *.zeadreyi.company
+*.zealamp.com
 *.zealcapitex.store
 *.zealfondmere-au.com
 *.zealkeepreserve.store
@@ -23592,7 +23313,6 @@
 *.zebufundorio.net
 *.zecchella.org
 *.zecchella.shop
-*.zecchiara.shop
 *.zechariahmillicent.net
 *.zedaksiz.live
 *.zedaksiz-de.live
@@ -23668,7 +23388,6 @@
 *.zelancia.live
 *.zelancia.net
 *.zelancia.shop
-*.zelancia-ai.click
 *.zelancia-ai.pro
 *.zelancia-ai-app.com
 *.zelancia-ai-fr.live
@@ -23689,7 +23408,6 @@
 *.zeldrunek.com
 *.zelilekatomoti.info
 *.zelioraprotocentrade.com
-*.zelis-okta.com
 *.zelkamy.click
 *.zelkarpivo.net
 *.zelkarpivoplatform.com
@@ -23708,6 +23426,7 @@
 *.zelmorixquenthara.net
 *.zelmoxatriqen.com
 *.zelmuki.shop
+*.zelomire.com
 *.zelomisdam.com
 *.zelono.de
 *.zelorastoriatrade.com
@@ -23824,7 +23543,6 @@
 *.zeniteri-ai.net
 *.zeniteri-app.fr
 *.zeniterianalyse.digital
-*.zeniterifrancesoftware.pro
 *.zenitfondo.store
 *.zenith-ai.live
 *.zenith-array.digital
@@ -23845,7 +23563,6 @@
 *.zenithkapivex.digital
 *.zenithmeretrade.com
 *.zenithpekty.info
-*.zenithport.shop
 *.zenithquantwick.digital
 *.zenithradiar.net
 *.zenithrandenca.digital
@@ -23856,7 +23573,6 @@
 *.zenithvinstmere.net
 *.zenithwertstead.net
 *.zenithwertstead.pro
-*.zenithwertvale.store
 *.zenithwood.shop
 *.zenithxtrade.com
 *.zenitique.shop
@@ -23881,6 +23597,7 @@
 *.zenniagoods.com
 *.zennithwise.click
 *.zennithwise.net
+*.zennlodeassets.space
 *.zennoa.com
 *.zenoblade.site
 *.zenobot.site
@@ -24088,10 +23805,10 @@
 *.zerrstrebot.site
 *.zersnty.bond
 *.zertifiziert.de
+*.zertox.solutions
 *.zertoxedge.com
 *.zertoxedge.digital
 *.zeruyu-ciwowa.info
-*.zervanero-bot.com
 *.zervaqonio.shop
 *.zervulkait.digital
 *.zervulkait.live
@@ -24184,6 +23901,7 @@
 *.zghb-ing.com
 *.zghjwca.top
 *.zgmgugfxlcoza.online
+*.zgxqdy.com
 *.zgynrrjy.shop
 *.zgywtizyoykmw.site
 *.zgzbjj.com
@@ -24204,6 +23922,7 @@
 *.zhaochangli.cn
 *.zhbmusical.com
 *.zhbqzz.com
+*.zhcn-store-steampowered.cn
 *.zhejiangyouxidating.shop
 *.zhenglijiancai.com
 *.zhengwushi.com
@@ -24314,7 +24033,7 @@
 *.zielwertburg-ai.com
 *.zierfischebayer.de
 *.ziffdavisb2b.com
-*.zifytye.com
+*.zig-zag-informationo.top
 *.zigaretten-bestellen.net
 *.zigaretten-polen.com
 *.zigaretten-steuerfrei-bestellen.com
@@ -24322,7 +24041,6 @@
 *.zigi.app
 *.zignalor.at
 *.zigse.com
-*.zihinlab.com
 *.zihinlab.net
 *.zikirler.com
 *.zikroarg.com
@@ -24362,8 +24080,8 @@
 *.zinselturat.net
 *.zinseritatum.com
 *.zinsmanager.de
+*.zinsmehr-morketse.com
 *.zinsmehr-morketse.net
-*.zinsmehrmorketse.shop
 *.zinsmehrmorketse-ia.com
 *.zinsorex-solution.com
 *.zintoaravex.com
@@ -24418,7 +24136,6 @@
 *.zirvik.com
 *.zirvoriux.de
 *.zisk-plus.net
-*.zisk-plus-pl.com
 *.ziskapp.click
 *.ziskontria-app.click
 *.ziskontria-app.com
@@ -24441,7 +24158,6 @@
 *.zivdorralson.com
 *.zivunserovena.com
 *.zivysai.com
-*.ziward.app
 *.ziwere-botuja.info
 *.zixyvia.com
 *.ziyemy.shop
@@ -24498,6 +24214,7 @@
 *.zlancia-ai.com
 *.zlarsfklnxlaj.online
 *.zlataera.com
+*.zlatafondovina-ai.net
 *.zlatarendacka.shop
 *.zlatnariznavana.net
 *.zlatnifondgrad.click
@@ -24588,9 +24305,6 @@
 *.zoecex.com
 *.zoeedn.com
 *.zoewarszawa.shop
-*.zoeyloves.com
-*.zoeyloves.net
-*.zoeyloves.store
 *.zoferex.com
 *.zofiamoda.com
 *.zofise.world
@@ -24680,6 +24394,7 @@
 *.zoom.house
 *.zoom.limited
 *.zoom.loans
+*.zoom.management
 *.zoom.ngo
 *.zoom.ong
 *.zoom.support
@@ -24691,6 +24406,7 @@
 *.zoom-biz-news.ro
 *.zoom-class.com
 *.zoom-community.us
+*.zoom-connectwise-video.xyz
 *.zoom-cut.com
 *.zoom-developers.us
 *.zoom-explore.us
@@ -24711,6 +24427,7 @@
 *.zoom-mile.com
 *.zoom-partners.us
 *.zoom-redirect.org
+*.zoom-sc.com
 *.zoom-shop.com
 *.zoom-smart.art
 *.zoom-smart.cloud
@@ -24731,8 +24448,8 @@
 *.zoom-up.fr
 *.zoom-updater.help
 *.zoom-updater.online
-*.zoom-url.org
 *.zoom-us.download
+*.zoom-us.help
 *.zoom-vps.top
 *.zoom-webapp.com
 *.zoom-workspace.net
@@ -24757,6 +24474,7 @@
 *.zoragainwix.com
 *.zorakapitex.store
 *.zorango.com
+*.zoraporostnica.live
 *.zoraporostnica.net
 *.zoraporostnica.shop
 *.zoraulagoniste.net
@@ -24874,6 +24592,7 @@
 *.zrhspwerkstatt.de
 *.zrivalendu.pro
 *.zrlssa.biz
+*.zrluer.cc
 *.zrobntf.bond
 *.zrobntz.bond
 *.zrokna.live
@@ -24890,13 +24609,11 @@
 *.zsi4.com
 *.zsio.net
 *.zsjysj.com
-*.zskal.live
 *.zsnpkdah.shop
 *.zssgjx.com
 *.zsthrkv.bond
 *.zstianhua.com
 *.zstrespirk.site
-*.zsupplyclothingmall.sbs
 *.zt-biotech.com
 *.zt-m.ru
 *.zt-whatsapp.com
@@ -24996,7 +24713,6 @@
 *.zurelochain.shop
 *.zuremato.com
 *.zuremavokri.com
-*.zurevanto.pro
 *.zurevelhx.org
 *.zurew.info
 *.zurfek.shop
@@ -25006,7 +24722,6 @@
 *.zurorenivavifexuvapa.life
 *.zururevazeno.com
 *.zusammenmitthule.de
-*.zuskanat1veeth.org
 *.zuspin.com
 *.zusymie.pro
 *.zutozone.com
@@ -25048,6 +24763,7 @@
 *.zvoleje.cz
 *.zvoralek.com
 *.zvrm.info
+*.zvstrfk.bond
 *.zvtlzusgtazbm.site
 *.zvuker.net
 *.zw-whatsapp.com
@@ -25075,7 +24791,6 @@
 *.zxcdn.com
 *.zxcrtsn.cfd
 *.zxcvbnmasdfghjkl.xyz
-*.zxdsx.com
 *.zxfzgfvajcrlo.website
 *.zxpra.ink
 *.zxttv8trk.com
@@ -25126,7 +24841,6 @@
 *.zylerionapp-platform.com
 *.zylkenixprimo.org
 *.zylkenixprimoai.com
-*.zylkenixprimoai.digital
 *.zylkex.pro
 *.zyloranthoxtrade.com
 *.zylto.shop
@@ -25187,7 +24901,6 @@
 *.zyrenqofalmex.net
 *.zyronethvector.click
 *.zyronethvector-ai.net
-*.zyronethvector-it.com
 *.zyronpaneele.com
 *.zyrrfixnext.site
 *.zyrvexa.digital
